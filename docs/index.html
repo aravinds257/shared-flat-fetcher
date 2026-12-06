@@ -1,0 +1,536 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>London Room Tracker — EC4A 4AU</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #2563eb;
+      --accent-soft: #dbeafe;
+      --ok-bg: #dcfce7;
+      --ok-text: #166534;
+      --warn-bg: #fef3c7;
+      --warn-text: #92400e;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --surface: #111827;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #1e293b;
+        --accent: #60a5fa;
+        --accent-soft: #1e3a8a;
+        --ok-bg: #064e3b;
+        --ok-text: #6ee7b7;
+        --warn-bg: #78350f;
+        --warn-text: #fde68a;
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+
+    .container {
+      max-inline-size: 1280px;
+      margin-inline: auto;
+      padding: 1.5rem 1rem 3rem;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 1rem;
+      margin-block-end: 1.25rem;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(1.35rem, 2.5vw, 1.85rem);
+    }
+
+    .subtitle {
+      margin: 0.25rem 0 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 0.75rem;
+      margin-block-end: 1.25rem;
+    }
+
+    .stat-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.85rem 1rem;
+    }
+
+    .stat-label {
+      font-size: 0.8rem;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .stat-value {
+      font-size: 1.35rem;
+      font-weight: 700;
+      margin-block-start: 0.2rem;
+    }
+
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      align-items: end;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem;
+      margin-block-end: 1.25rem;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+      min-inline-size: 140px;
+      flex: 1 1 160px;
+    }
+
+    .field label {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    .field input,
+    .field select {
+      padding: 0.5rem 0.65rem;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: var(--bg);
+      color: var(--text);
+      font: inherit;
+    }
+
+    .checkbox-field {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding-block: 0.45rem;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+
+    .table-wrapper {
+      overflow: auto;
+      max-inline-size: 100%;
+      max-block-size: min(680px, 75vh);
+      container-type: inline-size;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+
+    table {
+      width: 100%;
+      min-inline-size: 920px;
+      border-collapse: separate;
+      border-spacing: 0;
+      font-size: 0.92rem;
+    }
+
+    caption {
+      text-align: start;
+      padding: 0.85rem 1rem;
+      font-weight: 600;
+      border-bottom: 1px solid var(--border);
+    }
+
+    thead th {
+      position: sticky;
+      inset-block-start: 0;
+      z-index: 2;
+      background: var(--surface);
+      border-bottom: 2px solid var(--border);
+      text-align: start;
+      font-weight: 600;
+      white-space: nowrap;
+      padding: 0.65rem 0.85rem;
+    }
+
+    thead th:has(> button) {
+      padding: 0;
+    }
+
+    thead th > button {
+      all: unset;
+      box-sizing: border-box;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.4rem;
+      width: 100%;
+      min-height: 40px;
+      padding: 0.65rem 0.85rem;
+      cursor: pointer;
+    }
+
+    thead th > button:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: -2px;
+    }
+
+    thead th > button::after {
+      content: "↕";
+      opacity: 0.45;
+      font-size: 0.8rem;
+    }
+
+    thead th[aria-sort="ascending"] > button::after {
+      content: "↑";
+      opacity: 1;
+      color: var(--accent);
+    }
+
+    thead th[aria-sort="descending"] > button::after {
+      content: "↓";
+      opacity: 1;
+      color: var(--accent);
+    }
+
+    tbody td,
+    tbody th {
+      padding: 0.7rem 0.85rem;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    tbody tr:hover {
+      background: color-mix(in srgb, var(--accent) 6%, transparent);
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 0.15rem 0.5rem;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .badge-ok { background: var(--ok-bg); color: var(--ok-text); }
+    .badge-warn { background: var(--warn-bg); color: var(--warn-text); }
+    .badge-info { background: var(--accent-soft); color: var(--accent); }
+
+    a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+    }
+
+    .empty-state {
+      padding: 2rem;
+      text-align: center;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>London Room Tracker</h1>
+        <p class="subtitle">Commutable ≤ 40 mins to Goldman Sachs International UK (EC4A 4AU) · ≤ £1,000/mo incl. bills</p>
+      </div>
+      <div>
+        <label for="file-input" class="badge badge-info" style="cursor:pointer;">Load local listings.json</label>
+        <input id="file-input" type="file" accept=".json,application/json" hidden />
+      </div>
+    </header>
+
+    <section class="stats" aria-label="Summary metrics">
+      <div class="stat-card">
+        <div class="stat-label">Matching Rooms</div>
+        <div class="stat-value" id="stat-count">0</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Best Score</div>
+        <div class="stat-value" id="stat-best">—</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Fastest Commute</div>
+        <div class="stat-value" id="stat-commute">—</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Car Viable</div>
+        <div class="stat-value" id="stat-parking">0</div>
+      </div>
+    </section>
+
+    <section class="filters" aria-label="Filter listings">
+      <div class="field">
+        <label for="filter-search">Search</label>
+        <input id="filter-search" type="search" placeholder="Area, desk, en-suite..." />
+      </div>
+      <div class="field">
+        <label for="filter-area">Area</label>
+        <select id="filter-area">
+          <option value="">All areas</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="filter-max-cost">Max Cost (£/mo)</label>
+        <input id="filter-max-cost" type="number" value="1000" min="500" max="2500" step="25" />
+      </div>
+      <div class="field">
+        <label for="filter-max-commute">Max Commute (mins)</label>
+        <input id="filter-max-commute" type="number" value="40" min="5" max="90" step="5" />
+      </div>
+      <div class="checkbox-field">
+        <input id="filter-parking" type="checkbox" />
+        <label for="filter-parking">Keep-Car Parking Only</label>
+      </div>
+    </section>
+
+    <div id="sort-status" class="sr-only" role="status"></div>
+
+    <div tabindex="0" role="region" aria-labelledby="listings-caption" class="table-wrapper">
+      <table id="listings-table">
+        <caption id="listings-caption">Ranked Room Matches (click headers to sort)</caption>
+        <thead>
+          <tr>
+            <th scope="col" data-type="number" aria-sort="descending">
+              <button type="button" commandfor="listings-table" command="--sort" aria-description="Sortable">Score</button>
+            </th>
+            <th scope="col" data-type="text">
+              <button type="button" commandfor="listings-table" command="--sort" aria-description="Sortable">Listing</button>
+            </th>
+            <th scope="col" data-type="text">
+              <button type="button" commandfor="listings-table" command="--sort" aria-description="Sortable">Area</button>
+            </th>
+            <th scope="col" data-type="number">
+              <button type="button" commandfor="listings-table" command="--sort" aria-description="Sortable">Eff. Cost</button>
+            </th>
+            <th scope="col" data-type="number">
+              <button type="button" commandfor="listings-table" command="--sort" aria-description="Sortable">Commute</button>
+            </th>
+            <th scope="col">Flatmates / Bath</th>
+            <th scope="col" data-type="number">
+              <button type="button" commandfor="listings-table" command="--sort" aria-description="Sortable">Safety</button>
+            </th>
+            <th scope="col" data-type="number">
+              <button type="button" commandfor="listings-table" command="--sort" aria-description="Sortable">Tiffin</button>
+            </th>
+            <th scope="col">Car / Parking</th>
+          </tr>
+        </thead>
+        <tbody id="listings-body"></tbody>
+      </table>
+      <div id="empty-state" class="empty-state" hidden>No listings match your current filters.</div>
+    </div>
+  </div>
+
+  <script>
+    const table = document.getElementById("listings-table");
+    const tbody = document.getElementById("listings-body");
+    const statusEl = document.getElementById("sort-status");
+    const emptyState = document.getElementById("empty-state");
+    const collator = new Intl.Collator(undefined, { numeric: true, sensitivity: "base" });
+
+    let allListings = [];
+
+    function createCell(text, dataValue) {
+      const td = document.createElement("td");
+      td.textContent = text;
+      if (dataValue !== undefined && dataValue !== null) {
+        td.dataset.value = String(dataValue);
+      }
+      return td;
+    }
+
+    function renderRows(items) {
+      tbody.textContent = "";
+      emptyState.hidden = items.length > 0;
+
+      for (const item of items) {
+        const tr = document.createElement("tr");
+
+        const scoreTd = document.createElement("td");
+        scoreTd.dataset.value = String(item.overall_score ?? 0);
+        const scoreBadge = document.createElement("span");
+        scoreBadge.className = "badge " + (item.overall_score >= 70 ? "badge-ok" : "badge-info");
+        scoreBadge.textContent = `${item.overall_score}/100`;
+        scoreTd.appendChild(scoreBadge);
+        tr.appendChild(scoreTd);
+
+        const titleTd = document.createElement("td");
+        titleTd.dataset.value = item.title || "";
+        const link = document.createElement("a");
+        link.href = item.url || "#";
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        link.textContent = item.title || "Untitled";
+        titleTd.appendChild(link);
+        const src = document.createElement("div");
+        src.style.fontSize = "0.78rem";
+        src.style.color = "var(--muted)";
+        src.textContent = `${item.source || ""} · ${item.matched_space_keywords || "Standard double"}`;
+        titleTd.appendChild(src);
+        tr.appendChild(titleTd);
+
+        tr.appendChild(createCell(`${item.area || ""} (${item.postcode || ""})`, item.area || ""));
+
+        const billsLabel = item.bills_included === true ? "incl." : item.bills_included === false ? "excl. (est.)" : "unspec.";
+        tr.appendChild(createCell(`£${item.effective_monthly_cost}/mo (${billsLabel})`, item.effective_monthly_cost));
+
+        const comm = item.commute_minutes;
+        tr.appendChild(createCell(comm != null ? `${comm} mins` : "—", comm ?? 999));
+
+        const fm = item.flatmates_count != null ? `${item.flatmates_count} flatmates` : "? flatmates";
+        const bath = item.ensuite ? "En-suite" : item.bathrooms_count ? `${item.bathrooms_count} bath` : "? bath";
+        tr.appendChild(createCell(`${fm} · ${bath}`));
+
+        tr.appendChild(createCell(`${item.safety_score ?? "—"}/100`, item.safety_score ?? 0));
+        tr.appendChild(createCell(`${item.tiffin_score ?? "—"}/100`, item.tiffin_score ?? 0));
+
+        const carTd = document.createElement("td");
+        const carBadge = document.createElement("span");
+        const viable = String(item.car_recommendation || "").includes("Keep Car Viable");
+        carBadge.className = "badge " + (viable ? "badge-ok" : "badge-warn");
+        carBadge.textContent = viable ? "Keep Car Viable" : "Sell Car Rec.";
+        carTd.appendChild(carBadge);
+        tr.appendChild(carTd);
+
+        tbody.appendChild(tr);
+      }
+
+      document.getElementById("stat-count").textContent = String(items.length);
+      document.getElementById("stat-best").textContent = items.length ? `${Math.max(...items.map(i => i.overall_score || 0))}/100` : "—";
+      const commutes = items.map(i => i.commute_minutes).filter(c => c != null);
+      document.getElementById("stat-commute").textContent = commutes.length ? `${Math.min(...commutes)} mins` : "—";
+      document.getElementById("stat-parking").textContent = String(items.filter(i => String(i.car_recommendation || "").includes("Keep Car Viable")).length);
+    }
+
+    function applyFilters() {
+      const q = document.getElementById("filter-search").value.trim().toLowerCase();
+      const area = document.getElementById("filter-area").value;
+      const maxCost = Number(document.getElementById("filter-max-cost").value) || 9999;
+      const maxCommute = Number(document.getElementById("filter-max-commute").value) || 999;
+      const parkingOnly = document.getElementById("filter-parking").checked;
+
+      const filtered = allListings.filter(item => {
+        if (area && item.area !== area) return false;
+        if ((item.effective_monthly_cost ?? 0) > maxCost) return false;
+        if (item.commute_minutes != null && item.commute_minutes > maxCommute) return false;
+        if (parkingOnly && !String(item.car_recommendation || "").includes("Keep Car Viable")) return false;
+        if (q) {
+          const hay = `${item.title} ${item.area} ${item.postcode} ${item.matched_space_keywords}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+      renderRows(filtered);
+    }
+
+    function populateAreas(items) {
+      const select = document.getElementById("filter-area");
+      const current = select.value;
+      select.textContent = "";
+      const allOpt = document.createElement("option");
+      allOpt.value = "";
+      allOpt.textContent = "All areas";
+      select.appendChild(allOpt);
+      for (const a of [...new Set(items.map(i => i.area).filter(Boolean))].sort()) {
+        const opt = document.createElement("option");
+        opt.value = a;
+        opt.textContent = a;
+        select.appendChild(opt);
+      }
+      select.value = current;
+    }
+
+    function loadData(data) {
+      allListings = Array.isArray(data) ? data : [];
+      populateAreas(allListings);
+      applyFilters();
+    }
+
+    function sortBy(button) {
+      const th = button.closest("th");
+      const direction = th.getAttribute("aria-sort") === "ascending" ? "descending" : "ascending";
+      for (const header of table.tHead.rows[0].cells) header.removeAttribute("aria-sort");
+      th.setAttribute("aria-sort", direction);
+
+      const index = th.cellIndex;
+      const type = th.dataset.type;
+      const factor = direction === "ascending" ? 1 : -1;
+      const rows = [...tbody.rows];
+      const value = (row) => row.cells[index].dataset.value ?? row.cells[index].textContent.trim();
+
+      rows.sort((a, b) =>
+        factor * (type === "number" ? Number(value(a)) - Number(value(b)) : collator.compare(value(a), value(b)))
+      );
+
+      for (const row of rows) {
+        if (typeof tbody.moveBefore === "function") tbody.moveBefore(row, null);
+        else tbody.appendChild(row);
+      }
+      statusEl.textContent = `Sorted by ${button.textContent.trim()}, ${direction}, ${rows.length} rows`;
+    }
+
+    table.addEventListener("command", (event) => {
+      if (event.command === "--sort") sortBy(event.source);
+    });
+    if (!("commandForElement" in HTMLButtonElement.prototype)) {
+      for (const btn of table.tHead.querySelectorAll('button[command="--sort"]')) {
+        btn.addEventListener("click", () => sortBy(btn));
+      }
+    }
+
+    for (const id of ["filter-search", "filter-area", "filter-max-cost", "filter-max-commute", "filter-parking"]) {
+      document.getElementById(id).addEventListener("input", applyFilters);
+      document.getElementById(id).addEventListener("change", applyFilters);
+    }
+
+    document.getElementById("file-input").addEventListener("change", async (e) => {
+      const file = e.target.files?.[0];
+      if (!file) return;
+      loadData(JSON.parse(await file.text()));
+    });
+
+    fetch("./listings.json")
+      .then((r) => (r.ok ? r.json() : []))
+      .then(loadData)
+      .catch(() => loadData([]));
+  </script>
+</body>
+</html>
