@@ -33,6 +33,8 @@ class SpareRoomScraper(BaseScraper):
 
     def build_search_url(self, area: SearchArea, max_rent: int) -> str:
         params = {
+            "action": "search",
+            "flatshare_type": "offered",
             "search": area.postcode or area.name,
             "mode": "list",
             "max_rent": max_rent,
@@ -59,7 +61,8 @@ class SpareRoomScraper(BaseScraper):
             id_match = re.search(r"flatshare_id=(\d+)", full_url)
             ext_id = card.get("data-listing-id") or (id_match.group(1) if id_match else full_url)
 
-            title = link_el.get_text(" ", strip=True)
+            title_el = card.select_one("h2, .listing-card__title")
+            title = title_el.get_text(" ", strip=True) if title_el else link_el.get_text(" ", strip=True)
             price_el = card.select_one(".listing-card__price, .listingPrice, strong.listingPrice")
             price_text = price_el.get_text(" ", strip=True) if price_el else card.get_text(" ", strip=True)
             monthly_rent = parse_monthly_rent(price_text)

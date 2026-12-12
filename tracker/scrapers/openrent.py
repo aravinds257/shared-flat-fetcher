@@ -32,9 +32,10 @@ class OpenRentScraper(BaseScraper):
     source_name = "openrent"
 
     def build_search_url(self, area: SearchArea, max_rent: int) -> str:
+        slug = re.sub(r"[^a-z0-9]+", "-", area.name.lower()).strip("-")
         term = quote_plus(f"{area.name} London")
         return (
-            f"{OPENRENT_BASE}/properties-to-rent/{term}"
+            f"{OPENRENT_BASE}/properties-to-rent/{slug}-london"
             f"?term={term}&prices_max={max_rent}&rooms_only=true"
         )
 
