@@ -55,6 +55,11 @@ def test_store_upsert_price_drop_and_export(tmp_path: Path) -> None:
     assert len(data) == 1
     assert data[0]["monthly_rent"] == 920
 
+    # Reposted listing with different external_id but same source/title/rent is deduplicated
+    repost = raw.model_copy(update={"external_id": "101"})
+    store.upsert(evaluator.evaluate(repost))
+    assert len(store.get_passing_listings()) == 1
+
     msg = format_telegram_message(ev2, is_price_drop=True)
     assert "PRICE DROP" in msg
     assert "£920/mo" in msg

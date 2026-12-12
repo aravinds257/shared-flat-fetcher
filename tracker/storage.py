@@ -131,7 +131,20 @@ class ListingStore:
                 ORDER BY overall_score DESC, effective_monthly_cost ASC
                 """
             ).fetchall()
-        return [EvaluatedListing.model_validate_json(r[0]) for r in rows]
+        seen_keys = set()
+        unique: List[EvaluatedListing] = []
+        for r in rows:
+            item = EvaluatedListing.model_validate_json(r[0])
+            dedup_key = (
+                item.listing.source,
+                item.listing.title.strip().lower(),
+                item.listing.monthly_rent,
+            )
+            if dedup_key in seen_keys:
+                continue
+            seen_keys.add(dedup_key)
+            unique.append(item)
+        return unique
 
     def export_reports(self, csv_path: str | Path, json_path: str | Path) -> int:
         """Export passing listings to CSV and JSON. Returns count exported."""
