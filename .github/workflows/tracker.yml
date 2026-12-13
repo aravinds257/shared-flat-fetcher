@@ -2,7 +2,8 @@ name: London Room Tracker
 
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    # Hourly at :23 past the hour avoids :00/:30 GitHub Actions queue spikes
+    - cron: "23 * * * *"
   workflow_dispatch:
 
 permissions:
