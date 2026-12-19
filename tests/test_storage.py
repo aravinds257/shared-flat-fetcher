@@ -27,6 +27,7 @@ def test_store_upsert_price_drop_and_export(tmp_path: Path) -> None:
         room_type="double",
         flatmates_count=2,
         bathrooms_count=2,
+        min_term_months=6,
         description="Desk space included.",
     )
     ev1 = evaluator.evaluate(raw)
@@ -64,3 +65,4 @@ def test_store_upsert_price_drop_and_export(tmp_path: Path) -> None:
     assert "PRICE DROP" in msg
     assert "£920/mo" in msg
     assert "EC4A 4AU" in msg
+    assert "Min Term: 6 months" in msg

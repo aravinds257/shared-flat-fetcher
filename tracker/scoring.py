@@ -60,6 +60,16 @@ class ListingEvaluator:
         ):
             rejections.append("More than 2 flatmates without 2+ bathrooms or en-suite")
 
+        # 3b. Minimum tenancy term filter
+        if (
+            self.cfg.flatshare.max_acceptable_min_term_months is not None
+            and listing.min_term_months is not None
+            and listing.min_term_months > self.cfg.flatshare.max_acceptable_min_term_months
+        ):
+            rejections.append(
+                f"Minimum term {listing.min_term_months}m exceeds max {self.cfg.flatshare.max_acceptable_min_term_months}m"
+            )
+
         # 4. Commute <= 40 mins
         commute_mins, commute_summary = self.commute.estimate(listing.area, listing.postcode)
         if commute_mins is not None and commute_mins > self.cfg.workplace.max_commute_minutes:

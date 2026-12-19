@@ -28,6 +28,7 @@ class FlatshareConfig(BaseModel):
     max_flatmates: int = 3
     min_bathrooms_if_more_than_2_flatmates: int = 2
     require_double_room: bool = True
+    max_acceptable_min_term_months: Optional[int] = 12
 
 
 class ScoringConfig(BaseModel):

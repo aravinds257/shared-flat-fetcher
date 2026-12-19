@@ -106,3 +106,25 @@ def test_more_than_three_flatmates_rejected() -> None:
     res = evaluator.evaluate(raw)
     assert res.passes_hard_filters is False
     assert any("exceeds max 3" in r for r in res.filter_rejection_reasons)
+
+
+def test_min_term_exceeding_max_rejected() -> None:
+    evaluator = ListingEvaluator(_make_config())
+    raw = RawListing(
+        source="openrent",
+        external_id="5",
+        url="https://example.com/5",
+        title="Double Room",
+        area="Ilford",
+        postcode="IG1",
+        monthly_rent=900,
+        bills_included=True,
+        room_type="double",
+        flatmates_count=1,
+        bathrooms_count=1,
+        min_term_months=24,
+        description="24 months minimum tenancy.",
+    )
+    res = evaluator.evaluate(raw)
+    assert res.passes_hard_filters is False
+    assert any("Minimum term 24m exceeds max 12m" in r for r in res.filter_rejection_reasons)

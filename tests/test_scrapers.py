@@ -5,6 +5,7 @@ from tracker.scrapers.base import (
     detect_bills_included,
     extract_bathrooms_count,
     extract_flatmates_count,
+    extract_min_term_months,
     parse_monthly_rent,
 )
 from tracker.scrapers.openrent import OpenRentScraper
@@ -25,6 +26,10 @@ def test_bills_and_flatmates_extraction() -> None:
     assert extract_flatmates_count("Share with 2 flatmates") == 2
     assert extract_flatmates_count("3-bed flat near station") == 2
     assert extract_bathrooms_count("3-bed flat with 2 bathrooms") == 2
+    assert extract_min_term_months("Minimum term: 6 months") == 6
+    assert extract_min_term_months("12 month minimum stay") == 12
+    assert extract_min_term_months("No minimum term") == 0
+    assert extract_min_term_months("Spacious double room") is None
 
 
 def test_spareroom_html_parsing() -> None:

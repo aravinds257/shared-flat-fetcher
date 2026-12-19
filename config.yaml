@@ -13,6 +13,7 @@ flatshare:
   max_flatmates: 3
   min_bathrooms_if_more_than_2_flatmates: 2
   require_double_room: true
+  max_acceptable_min_term_months: 12  # Reject if landlord requires > 12 months min term
 
 scoring:
   min_alert_score: 55

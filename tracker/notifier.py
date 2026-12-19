@@ -26,6 +26,12 @@ def format_telegram_message(item: EvaluatedListing, is_price_drop: bool = False)
     baths_str = "En-suite" if r.ensuite else (f"{r.bathrooms_count} bath" if r.bathrooms_count else "?")
     commute_str = f"{item.commute_minutes} mins" if item.commute_minutes is not None else "Unknown"
     space_kw = ", ".join(item.matched_space_keywords) if item.matched_space_keywords else "Standard double"
+    if r.min_term_months == 0:
+        min_term_str = "No minimum"
+    elif r.min_term_months is not None:
+        min_term_str = f"{r.min_term_months} months"
+    else:
+        min_term_str = "Unspecified"
 
     lines = [
         f"{badge} | Score: <b>{item.overall_score}/100</b>",
@@ -33,7 +39,7 @@ def format_telegram_message(item: EvaluatedListing, is_price_drop: bool = False)
         f"📍 {html.escape(r.area)} ({html.escape(r.postcode or '')}) — <i>{r.source.title()}</i>",
         f"💷 £{r.monthly_rent}/mo ({bills_str} → <b>£{item.effective_monthly_cost}/mo</b>)",
         f"🚇 Commute to EC4A 4AU: <b>{commute_str}</b> ({html.escape(item.commute_summary)})",
-        f"👥 Flatmates: {flatmates_str} | 🚿 {baths_str}",
+        f"👥 Flatmates: {flatmates_str} | 🚿 {baths_str} | 📅 Min Term: {min_term_str}",
         f"🖥️ Space: {item.space_score}/100 ({html.escape(space_kw)})",
         f"🛡️ Safety: {item.safety_score}/100 | 🍛 Tiffin: {item.tiffin_score}/100",
         f"🚗 {html.escape(item.car_recommendation)}",

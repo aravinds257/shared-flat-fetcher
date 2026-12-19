@@ -18,6 +18,7 @@ from tracker.scrapers.base import (
     detect_room_type,
     extract_bathrooms_count,
     extract_flatmates_count,
+    extract_min_term_months,
     parse_monthly_rent,
 )
 
@@ -90,6 +91,7 @@ class SpareRoomScraper(BaseScraper):
                     flatmates_count=extract_flatmates_count(combined_text),
                     bathrooms_count=extract_bathrooms_count(combined_text),
                     ensuite=detect_ensuite(combined_text),
+                    min_term_months=extract_min_term_months(combined_text),
                     description=desc_text,
                 )
             )

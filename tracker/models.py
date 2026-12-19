@@ -27,6 +27,7 @@ class RawListing(BaseModel):
     ensuite: bool = False
     furnished: Optional[str] = None  # "furnished", "unfurnished", "part-furnished", None
     available_from: Optional[str] = None
+    min_term_months: Optional[int] = None
     description: str = ""
     scraped_at: datetime = Field(default_factory=lambda: datetime.now(timezone.utc))
 

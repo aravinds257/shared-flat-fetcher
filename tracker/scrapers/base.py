@@ -93,6 +93,26 @@ def extract_bathrooms_count(text: str) -> Optional[int]:
     return None
 
 
+def extract_min_term_months(text: str) -> Optional[int]:
+    """Extract minimum tenancy term in months if mentioned."""
+    lower = text.lower()
+    if "no minimum term" in lower or "no min term" in lower:
+        return 0
+    m = re.search(
+        r"(?:min(?:imum)?\.?\s*(?:term|stay|tenancy|contract|let)?\s*:?\s*)(\d+)\s*(?:month|mth|mo)s?",
+        lower,
+    )
+    if m:
+        return int(m.group(1))
+    m_rev = re.search(r"(\d+)\s*(?:month|mth|mo)s?\s*(?:min(?:imum)?\.?|min\s+term)", lower)
+    if m_rev:
+        return int(m_rev.group(1))
+    m_yr = re.search(r"(?:min(?:imum)?\.?\s*(?:term|stay|tenancy|contract)?\s*:?\s*)(\d+)\s*year", lower)
+    if m_yr:
+        return int(m_yr.group(1)) * 12
+    return None
+
+
 class BaseScraper(ABC):
     """Abstract base class for property scrapers."""
 

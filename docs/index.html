@@ -332,6 +332,16 @@
         </select>
       </div>
       <div class="field">
+        <label for="filter-min-term">Max Min Term</label>
+        <select id="filter-min-term">
+          <option value="">Any term</option>
+          <option value="0">No minimum</option>
+          <option value="3">≤ 3 months</option>
+          <option value="6">≤ 6 months</option>
+          <option value="12">≤ 12 months</option>
+        </select>
+      </div>
+      <div class="field">
         <label for="filter-min-overall">Min Overall Score: <span id="val-overall">0</span></label>
         <input id="filter-min-overall" type="range" value="0" min="0" max="95" step="5" />
       </div>
@@ -375,6 +385,9 @@
               <button type="button" commandfor="listings-table" command="--sort" aria-description="Sortable">Commute</button>
             </th>
             <th scope="col">Flatmates / Bath</th>
+            <th scope="col" data-type="number">
+              <button type="button" commandfor="listings-table" command="--sort" aria-description="Sortable">Min Term</button>
+            </th>
             <th scope="col" data-type="number">
               <button type="button" commandfor="listings-table" command="--sort" aria-description="Sortable">Space</button>
             </th>
@@ -453,6 +466,9 @@
         const bath = item.ensuite ? "En-suite" : item.bathrooms_count ? `${item.bathrooms_count} bath` : "? bath";
         tr.appendChild(createCell(`${fm} · ${bath}`));
 
+        const termLabel = item.min_term_months === 0 ? "None" : item.min_term_months != null ? `${item.min_term_months}m` : "—";
+        tr.appendChild(createCell(termLabel, item.min_term_months ?? 999));
+
         tr.appendChild(createCell(`${item.space_score ?? "—"}/100`, item.space_score ?? 0));
         tr.appendChild(createCell(`${item.safety_score ?? "—"}/100`, item.safety_score ?? 0));
         tr.appendChild(createCell(`${item.tiffin_score ?? "—"}/100`, item.tiffin_score ?? 0));
@@ -482,6 +498,7 @@
       const maxCost = Number(document.getElementById("filter-max-cost").value) || 9999;
       const maxCommute = Number(document.getElementById("filter-max-commute").value) || 999;
       const parking = document.getElementById("filter-parking").value;
+      const maxMinTermVal = document.getElementById("filter-min-term").value;
       const minOverall = Number(document.getElementById("filter-min-overall").value) || 0;
       const minSpace = Number(document.getElementById("filter-min-space").value) || 0;
       const minSafety = Number(document.getElementById("filter-min-safety").value) || 0;
@@ -501,6 +518,7 @@
         const hasParking = String(item.car_recommendation || "").includes("Keep Car Viable");
         if (parking === "keep" && !hasParking) return false;
         if (parking === "sell" && hasParking) return false;
+        if (maxMinTermVal !== "" && item.min_term_months != null && item.min_term_months > Number(maxMinTermVal)) return false;
         if ((item.overall_score ?? 0) < minOverall) return false;
         if ((item.space_score ?? 0) < minSpace) return false;
         if ((item.safety_score ?? 0) < minSafety) return false;
@@ -576,6 +594,7 @@
       "filter-max-cost",
       "filter-max-commute",
       "filter-parking",
+      "filter-min-term",
       "filter-min-overall",
       "filter-min-space",
       "filter-min-safety",
@@ -593,6 +612,7 @@
       document.getElementById("filter-max-cost").value = "1000";
       document.getElementById("filter-max-commute").value = "40";
       document.getElementById("filter-parking").value = "";
+      document.getElementById("filter-min-term").value = "";
       document.getElementById("filter-min-overall").value = "0";
       document.getElementById("filter-min-space").value = "0";
       document.getElementById("filter-min-safety").value = "0";
