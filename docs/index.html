@@ -308,16 +308,47 @@
         </select>
       </div>
       <div class="field">
-        <label for="filter-max-cost">Max Cost (£/mo)</label>
-        <input id="filter-max-cost" type="number" value="1000" min="500" max="2500" step="25" />
+        <label for="filter-source">Source</label>
+        <select id="filter-source">
+          <option value="">All sources</option>
+          <option value="spareroom">SpareRoom</option>
+          <option value="openrent">OpenRent</option>
+        </select>
       </div>
       <div class="field">
-        <label for="filter-max-commute">Max Commute (mins)</label>
-        <input id="filter-max-commute" type="number" value="40" min="5" max="90" step="5" />
+        <label for="filter-max-cost">Max Cost (£/mo)</label>
+        <input id="filter-max-cost" type="number" value="1000" min="400" max="2500" step="25" />
       </div>
-      <div class="checkbox-field">
-        <input id="filter-parking" type="checkbox" />
-        <label for="filter-parking">Keep-Car Parking Only</label>
+      <div class="field">
+        <label for="filter-max-commute">Max Time to EC4A (mins): <span id="val-commute">40</span></label>
+        <input id="filter-max-commute" type="range" value="40" min="10" max="45" step="5" />
+      </div>
+      <div class="field">
+        <label for="filter-parking">Car / Parking</label>
+        <select id="filter-parking">
+          <option value="">All</option>
+          <option value="keep">Keep Car Viable (Parking)</option>
+          <option value="sell">Sell Car Rec. (No Parking)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="filter-min-overall">Min Overall Score: <span id="val-overall">0</span></label>
+        <input id="filter-min-overall" type="range" value="0" min="0" max="95" step="5" />
+      </div>
+      <div class="field">
+        <label for="filter-min-space">Min Space Score: <span id="val-space">0</span></label>
+        <input id="filter-min-space" type="range" value="0" min="0" max="95" step="5" />
+      </div>
+      <div class="field">
+        <label for="filter-min-safety">Min Safety Score: <span id="val-safety">0</span></label>
+        <input id="filter-min-safety" type="range" value="0" min="0" max="95" step="5" />
+      </div>
+      <div class="field">
+        <label for="filter-min-tiffin">Min Tiffin Score: <span id="val-tiffin">0</span></label>
+        <input id="filter-min-tiffin" type="range" value="0" min="0" max="95" step="5" />
+      </div>
+      <div class="field" style="flex:0 0 auto; min-inline-size:auto;">
+        <button id="btn-reset" type="button" style="padding:0.5rem 0.85rem;border:1px solid var(--border);border-radius:6px;background:var(--bg);color:var(--text);cursor:pointer;font:inherit;font-weight:600;">Reset</button>
       </div>
     </section>
 
@@ -344,6 +375,9 @@
               <button type="button" commandfor="listings-table" command="--sort" aria-description="Sortable">Commute</button>
             </th>
             <th scope="col">Flatmates / Bath</th>
+            <th scope="col" data-type="number">
+              <button type="button" commandfor="listings-table" command="--sort" aria-description="Sortable">Space</button>
+            </th>
             <th scope="col" data-type="number">
               <button type="button" commandfor="listings-table" command="--sort" aria-description="Sortable">Safety</button>
             </th>
@@ -419,6 +453,7 @@
         const bath = item.ensuite ? "En-suite" : item.bathrooms_count ? `${item.bathrooms_count} bath` : "? bath";
         tr.appendChild(createCell(`${fm} · ${bath}`));
 
+        tr.appendChild(createCell(`${item.space_score ?? "—"}/100`, item.space_score ?? 0));
         tr.appendChild(createCell(`${item.safety_score ?? "—"}/100`, item.safety_score ?? 0));
         tr.appendChild(createCell(`${item.tiffin_score ?? "—"}/100`, item.tiffin_score ?? 0));
 
@@ -443,15 +478,33 @@
     function applyFilters() {
       const q = document.getElementById("filter-search").value.trim().toLowerCase();
       const area = document.getElementById("filter-area").value;
+      const source = document.getElementById("filter-source").value;
       const maxCost = Number(document.getElementById("filter-max-cost").value) || 9999;
       const maxCommute = Number(document.getElementById("filter-max-commute").value) || 999;
-      const parkingOnly = document.getElementById("filter-parking").checked;
+      const parking = document.getElementById("filter-parking").value;
+      const minOverall = Number(document.getElementById("filter-min-overall").value) || 0;
+      const minSpace = Number(document.getElementById("filter-min-space").value) || 0;
+      const minSafety = Number(document.getElementById("filter-min-safety").value) || 0;
+      const minTiffin = Number(document.getElementById("filter-min-tiffin").value) || 0;
+
+      document.getElementById("val-commute").textContent = String(maxCommute);
+      document.getElementById("val-overall").textContent = String(minOverall);
+      document.getElementById("val-space").textContent = String(minSpace);
+      document.getElementById("val-safety").textContent = String(minSafety);
+      document.getElementById("val-tiffin").textContent = String(minTiffin);
 
       const filtered = allListings.filter(item => {
         if (area && item.area !== area) return false;
+        if (source && item.source !== source) return false;
         if ((item.effective_monthly_cost ?? 0) > maxCost) return false;
         if (item.commute_minutes != null && item.commute_minutes > maxCommute) return false;
-        if (parkingOnly && !String(item.car_recommendation || "").includes("Keep Car Viable")) return false;
+        const hasParking = String(item.car_recommendation || "").includes("Keep Car Viable");
+        if (parking === "keep" && !hasParking) return false;
+        if (parking === "sell" && hasParking) return false;
+        if ((item.overall_score ?? 0) < minOverall) return false;
+        if ((item.space_score ?? 0) < minSpace) return false;
+        if ((item.safety_score ?? 0) < minSafety) return false;
+        if ((item.tiffin_score ?? 0) < minTiffin) return false;
         if (q) {
           const hay = `${item.title} ${item.area} ${item.postcode} ${item.matched_space_keywords}`.toLowerCase();
           if (!hay.includes(q)) return false;
@@ -516,10 +569,36 @@
       }
     }
 
-    for (const id of ["filter-search", "filter-area", "filter-max-cost", "filter-max-commute", "filter-parking"]) {
+    const filterIds = [
+      "filter-search",
+      "filter-area",
+      "filter-source",
+      "filter-max-cost",
+      "filter-max-commute",
+      "filter-parking",
+      "filter-min-overall",
+      "filter-min-space",
+      "filter-min-safety",
+      "filter-min-tiffin",
+    ];
+    for (const id of filterIds) {
       document.getElementById(id).addEventListener("input", applyFilters);
       document.getElementById(id).addEventListener("change", applyFilters);
     }
+
+    document.getElementById("btn-reset").addEventListener("click", () => {
+      document.getElementById("filter-search").value = "";
+      document.getElementById("filter-area").value = "";
+      document.getElementById("filter-source").value = "";
+      document.getElementById("filter-max-cost").value = "1000";
+      document.getElementById("filter-max-commute").value = "40";
+      document.getElementById("filter-parking").value = "";
+      document.getElementById("filter-min-overall").value = "0";
+      document.getElementById("filter-min-space").value = "0";
+      document.getElementById("filter-min-safety").value = "0";
+      document.getElementById("filter-min-tiffin").value = "0";
+      applyFilters();
+    });
 
     document.getElementById("file-input").addEventListener("change", async (e) => {
       const file = e.target.files?.[0];
