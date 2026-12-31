@@ -173,7 +173,7 @@
     "safety_score": 60,
     "tiffin_score": 95,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17516412&search_id=1549625652&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625652%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17516412&search_id=1549964796&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549964796%26mode%3Dlist%26&"
   },
   {
     "overall_score": 82,
@@ -525,7 +525,7 @@
     "safety_score": 63,
     "tiffin_score": 92,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18541464&search_id=1549625885&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625885%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18541464&search_id=1549965151&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965151%26mode%3Dlist%26&"
   },
   {
     "overall_score": 79,
@@ -547,7 +547,7 @@
     "safety_score": 63,
     "tiffin_score": 92,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=16607725&search_id=1549625885&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625885%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=16607725&search_id=1549965151&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965151%26mode%3Dlist%26&"
   },
   {
     "overall_score": 79,
@@ -1058,6 +1058,28 @@
   {
     "overall_score": 79,
     "source": "spareroom",
+    "title": "Double room/Short-term 750 pcm bills included",
+    "area": "Canary Wharf",
+    "postcode": "E14",
+    "monthly_rent": 750,
+    "bills_included": true,
+    "effective_monthly_cost": 750,
+    "commute_minutes": 13,
+    "commute_summary": "Elizabeth Line to Farringdon (~13m)",
+    "flatmates_count": null,
+    "bathrooms_count": null,
+    "ensuite": false,
+    "min_term_months": null,
+    "space_score": 40,
+    "matched_space_keywords": "",
+    "safety_score": 82,
+    "tiffin_score": 84,
+    "car_recommendation": "Sell Car Recommended (No Parking Listed)",
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18542433&search_id=1549965260&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965260%26mode%3Dlist%26&"
+  },
+  {
+    "overall_score": 79,
+    "source": "spareroom",
     "title": "Super Offer-Asap Double Room Near Canary Wharf",
     "area": "Canary Wharf",
     "postcode": "E14",
@@ -1097,7 +1119,7 @@
     "safety_score": 82,
     "tiffin_score": 84,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18534498&search_id=1549625922&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625922%26mode%3Dlist%26&featured=1&?listing_click=1"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18534498&search_id=1549965260&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965260%26mode%3Dlist%26&featured=1&?listing_click=1"
   },
   {
     "overall_score": 79,
@@ -1216,7 +1238,7 @@
     "area": "Mill Hill",
     "postcode": "NW7",
     "monthly_rent": 825,
-    "bills_included": null,
+    "bills_included": true,
     "effective_monthly_cost": 825,
     "commute_minutes": 21,
     "commute_summary": "Thameslink to Farringdon (~21m)",
@@ -1229,7 +1251,7 @@
     "safety_score": 79,
     "tiffin_score": 76,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17096005&search_id=1549627154&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549627154%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17096005&search_id=1549966362&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966362%26mode%3Dlist%26&"
   },
   {
     "overall_score": 79,
@@ -1471,7 +1493,7 @@
     "safety_score": 60,
     "tiffin_score": 95,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18279321&search_id=1549625652&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625652%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18279321&search_id=1549964796&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549964796%26mode%3Dlist%26&"
   },
   {
     "overall_score": 78,
@@ -1559,7 +1581,7 @@
     "safety_score": 82,
     "tiffin_score": 84,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18537203&search_id=1549625922&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625922%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18537203&search_id=1549965260&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965260%26mode%3Dlist%26&"
   },
   {
     "overall_score": 78,
@@ -1779,7 +1801,7 @@
     "safety_score": 82,
     "tiffin_score": 84,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18306738&search_id=1549625922&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625922%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18306738&search_id=1549965260&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965260%26mode%3Dlist%26&"
   },
   {
     "overall_score": 78,
@@ -1823,7 +1845,7 @@
     "safety_score": 68,
     "tiffin_score": 91,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18411262&search_id=1549625734&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625734%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18411262&search_id=1549964918&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549964918%26mode%3Dlist%26&"
   },
   {
     "overall_score": 78,
@@ -2263,7 +2285,7 @@
     "safety_score": 60,
     "tiffin_score": 97,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18541176&search_id=1549625811&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625811%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18541176&search_id=1549965023&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965023%26mode%3Dlist%26&"
   },
   {
     "overall_score": 77,
@@ -2395,7 +2417,7 @@
     "safety_score": 60,
     "tiffin_score": 95,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18420434&search_id=1549625652&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625652%26mode%3Dlist%26&featured=1&?listing_click=1"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18420434&search_id=1549964796&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549964796%26mode%3Dlist%26&featured=1&?listing_click=1"
   },
   {
     "overall_score": 77,
@@ -2879,7 +2901,7 @@
     "safety_score": 64,
     "tiffin_score": 88,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18542163&search_id=1549625864&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625864%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18542163&search_id=1549965081&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965081%26mode%3Dlist%26&"
   },
   {
     "overall_score": 76,
@@ -3055,7 +3077,7 @@
     "safety_score": 82,
     "tiffin_score": 84,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18542177&search_id=1549625922&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625922%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18542177&search_id=1549965260&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965260%26mode%3Dlist%26&"
   },
   {
     "overall_score": 76,
@@ -3407,7 +3429,7 @@
     "safety_score": 79,
     "tiffin_score": 76,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=16689843&search_id=1549627154&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549627154%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=16689843&search_id=1549966362&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966362%26mode%3Dlist%26&"
   },
   {
     "overall_score": 76,
@@ -3583,7 +3605,7 @@
     "safety_score": 60,
     "tiffin_score": 95,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18541444&search_id=1549625652&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625652%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18541444&search_id=1549964796&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549964796%26mode%3Dlist%26&"
   },
   {
     "overall_score": 75,
@@ -3847,7 +3869,7 @@
     "safety_score": 68,
     "tiffin_score": 91,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18536545&search_id=1549324537&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549324537%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18536545&search_id=1549964918&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549964918%26mode%3Dlist%26&"
   },
   {
     "overall_score": 75,
@@ -4265,7 +4287,7 @@
     "safety_score": 64,
     "tiffin_score": 88,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17599570&search_id=1549625864&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625864%26mode%3Dlist%26&featured=1&?listing_click=1"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17599570&search_id=1549965081&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965081%26mode%3Dlist%26&featured=1&?listing_click=1"
   },
   {
     "overall_score": 74,
@@ -4639,7 +4661,7 @@
     "safety_score": 64,
     "tiffin_score": 88,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=11032990&search_id=1549625864&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625864%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=11032990&search_id=1549965081&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965081%26mode%3Dlist%26&"
   },
   {
     "overall_score": 74,
@@ -4727,7 +4749,7 @@
     "safety_score": 64,
     "tiffin_score": 88,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18533192&search_id=1549625864&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625864%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18533192&search_id=1549965081&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965081%26mode%3Dlist%26&"
   },
   {
     "overall_score": 74,
@@ -4793,7 +4815,7 @@
     "safety_score": 64,
     "tiffin_score": 88,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18184456&search_id=1549625864&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625864%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18184456&search_id=1549965081&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965081%26mode%3Dlist%26&"
   },
   {
     "overall_score": 74,
@@ -4837,7 +4859,7 @@
     "safety_score": 64,
     "tiffin_score": 85,
     "car_recommendation": "Keep Car Viable (Parking Mentioned)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18451203&search_id=1549626551&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626551%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18451203&search_id=1549965991&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965991%26mode%3Dlist%26&"
   },
   {
     "overall_score": 74,
@@ -4859,7 +4881,7 @@
     "safety_score": 61,
     "tiffin_score": 98,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=13929718&search_id=1549626236&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626236%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=13929718&search_id=1549965705&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965705%26mode%3Dlist%26&"
   },
   {
     "overall_score": 74,
@@ -4881,7 +4903,7 @@
     "safety_score": 61,
     "tiffin_score": 85,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17679155&search_id=1549625956&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625956%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17679155&search_id=1549965373&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965373%26mode%3Dlist%26&"
   },
   {
     "overall_score": 74,
@@ -5101,7 +5123,7 @@
     "safety_score": 64,
     "tiffin_score": 88,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18541854&search_id=1549625864&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625864%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18541854&search_id=1549965081&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965081%26mode%3Dlist%26&"
   },
   {
     "overall_score": 74,
@@ -5189,7 +5211,7 @@
     "safety_score": 82,
     "tiffin_score": 84,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18528677&search_id=1549625922&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625922%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18528677&search_id=1549965260&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965260%26mode%3Dlist%26&"
   },
   {
     "overall_score": 74,
@@ -5255,7 +5277,7 @@
     "safety_score": 60,
     "tiffin_score": 95,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18531638&search_id=1545409819&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1545409819%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18531638&search_id=1549964796&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549964796%26mode%3Dlist%26&"
   },
   {
     "overall_score": 74,
@@ -5453,7 +5475,7 @@
     "safety_score": 82,
     "tiffin_score": 84,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18541939&search_id=1549625922&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625922%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18541939&search_id=1549965260&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965260%26mode%3Dlist%26&"
   },
   {
     "overall_score": 74,
@@ -5585,7 +5607,7 @@
     "safety_score": 82,
     "tiffin_score": 84,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18541826&search_id=1549625922&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625922%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18541826&search_id=1549965260&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965260%26mode%3Dlist%26&"
   },
   {
     "overall_score": 74,
@@ -5805,7 +5827,7 @@
     "safety_score": 82,
     "tiffin_score": 84,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18541877&search_id=1549625922&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625922%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18541877&search_id=1549965260&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965260%26mode%3Dlist%26&"
   },
   {
     "overall_score": 74,
@@ -5827,7 +5849,7 @@
     "safety_score": 82,
     "tiffin_score": 84,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18541942&search_id=1549625922&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625922%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18541942&search_id=1549965260&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965260%26mode%3Dlist%26&"
   },
   {
     "overall_score": 74,
@@ -5916,6 +5938,28 @@
     "tiffin_score": 84,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
     "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18540183&search_id=1547671385&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1547671385%26mode%3Dlist%26&"
+  },
+  {
+    "overall_score": 74,
+    "source": "spareroom",
+    "title": "Double room with private bathroom available",
+    "area": "Stratford",
+    "postcode": "E15",
+    "monthly_rent": 990,
+    "bills_included": null,
+    "effective_monthly_cost": 990,
+    "commute_minutes": 16,
+    "commute_summary": "Elizabeth Line to Farringdon (~16m)",
+    "flatmates_count": null,
+    "bathrooms_count": 2,
+    "ensuite": true,
+    "min_term_months": null,
+    "space_score": 70,
+    "matched_space_keywords": "private bathroom",
+    "safety_score": 58,
+    "tiffin_score": 82,
+    "car_recommendation": "Sell Car Recommended (No Parking Listed)",
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18542354&search_id=1549965202&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965202%26mode%3Dlist%26&"
   },
   {
     "overall_score": 74,
@@ -6113,7 +6157,7 @@
     "safety_score": 58,
     "tiffin_score": 82,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18420020&search_id=1549625904&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625904%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18420020&search_id=1549965202&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965202%26mode%3Dlist%26&"
   },
   {
     "overall_score": 73,
@@ -6179,7 +6223,7 @@
     "safety_score": 79,
     "tiffin_score": 76,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17962454&search_id=1549627154&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549627154%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17962454&search_id=1549966362&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966362%26mode%3Dlist%26&"
   },
   {
     "overall_score": 73,
@@ -6201,7 +6245,7 @@
     "safety_score": 58,
     "tiffin_score": 82,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18541652&search_id=1549625904&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625904%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18541652&search_id=1549965202&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965202%26mode%3Dlist%26&"
   },
   {
     "overall_score": 73,
@@ -6707,7 +6751,7 @@
     "safety_score": 58,
     "tiffin_score": 82,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=3412620&search_id=1549625904&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625904%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=3412620&search_id=1549965202&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965202%26mode%3Dlist%26&"
   },
   {
     "overall_score": 73,
@@ -6795,7 +6839,7 @@
     "safety_score": 79,
     "tiffin_score": 76,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18516085&search_id=1549627154&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549627154%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18516085&search_id=1549966362&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966362%26mode%3Dlist%26&"
   },
   {
     "overall_score": 73,
@@ -6905,7 +6949,7 @@
     "safety_score": 60,
     "tiffin_score": 95,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18499985&search_id=1549625652&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625652%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18499985&search_id=1549964796&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549964796%26mode%3Dlist%26&"
   },
   {
     "overall_score": 73,
@@ -6971,7 +7015,7 @@
     "safety_score": 61,
     "tiffin_score": 85,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18541542&search_id=1549625956&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625956%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18541542&search_id=1549965373&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965373%26mode%3Dlist%26&"
   },
   {
     "overall_score": 73,
@@ -7301,7 +7345,7 @@
     "safety_score": 64,
     "tiffin_score": 88,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=15499843&search_id=1549625864&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625864%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=15499843&search_id=1549965081&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965081%26mode%3Dlist%26&"
   },
   {
     "overall_score": 73,
@@ -7895,7 +7939,7 @@
     "safety_score": 79,
     "tiffin_score": 76,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18364506&search_id=1549627154&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549627154%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18364506&search_id=1549966362&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966362%26mode%3Dlist%26&"
   },
   {
     "overall_score": 73,
@@ -8137,7 +8181,7 @@
     "safety_score": 63,
     "tiffin_score": 92,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=15722011&search_id=1549625885&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625885%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=15722011&search_id=1549965151&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965151%26mode%3Dlist%26&"
   },
   {
     "overall_score": 72,
@@ -8159,7 +8203,7 @@
     "safety_score": 63,
     "tiffin_score": 92,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18436496&search_id=1549625885&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625885%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18436496&search_id=1549965151&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965151%26mode%3Dlist%26&"
   },
   {
     "overall_score": 72,
@@ -8401,7 +8445,7 @@
     "safety_score": 63,
     "tiffin_score": 92,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18516094&search_id=1549625885&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625885%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18516094&search_id=1549965151&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965151%26mode%3Dlist%26&"
   },
   {
     "overall_score": 72,
@@ -8467,7 +8511,7 @@
     "safety_score": 63,
     "tiffin_score": 92,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17611627&search_id=1549625885&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625885%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17611627&search_id=1549965151&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965151%26mode%3Dlist%26&"
   },
   {
     "overall_score": 72,
@@ -8489,7 +8533,7 @@
     "safety_score": 63,
     "tiffin_score": 92,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17636946&search_id=1549625885&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625885%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17636946&search_id=1549965151&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965151%26mode%3Dlist%26&"
   },
   {
     "overall_score": 72,
@@ -8511,7 +8555,7 @@
     "safety_score": 68,
     "tiffin_score": 78,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18422597&search_id=1549626124&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626124%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18422597&search_id=1549965595&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965595%26mode%3Dlist%26&"
   },
   {
     "overall_score": 72,
@@ -8599,7 +8643,7 @@
     "safety_score": 68,
     "tiffin_score": 94,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18541642&search_id=1549626484&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626484%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18541642&search_id=1549965937&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965937%26mode%3Dlist%26&"
   },
   {
     "overall_score": 72,
@@ -8643,7 +8687,7 @@
     "safety_score": 68,
     "tiffin_score": 91,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17493186&search_id=1549625734&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625734%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17493186&search_id=1549964918&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549964918%26mode%3Dlist%26&"
   },
   {
     "overall_score": 72,
@@ -8731,7 +8775,7 @@
     "safety_score": 74,
     "tiffin_score": 76,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18373653&search_id=1549625938&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625938%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18373653&search_id=1549965314&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965314%26mode%3Dlist%26&"
   },
   {
     "overall_score": 72,
@@ -8753,7 +8797,7 @@
     "safety_score": 64,
     "tiffin_score": 88,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=12169636&search_id=1549066699&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549066699%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=12169636&search_id=1549965081&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965081%26mode%3Dlist%26&"
   },
   {
     "overall_score": 72,
@@ -8951,7 +8995,29 @@
     "safety_score": 68,
     "tiffin_score": 94,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18542270&search_id=1549626484&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626484%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18542270&search_id=1549965937&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965937%26mode%3Dlist%26&"
+  },
+  {
+    "overall_score": 72,
+    "source": "spareroom",
+    "title": "One room available to let in Stratford E15",
+    "area": "Stratford",
+    "postcode": "E15",
+    "monthly_rent": 800,
+    "bills_included": true,
+    "effective_monthly_cost": 800,
+    "commute_minutes": 16,
+    "commute_summary": "Elizabeth Line to Farringdon (~16m)",
+    "flatmates_count": null,
+    "bathrooms_count": null,
+    "ensuite": false,
+    "min_term_months": null,
+    "space_score": 40,
+    "matched_space_keywords": "",
+    "safety_score": 58,
+    "tiffin_score": 82,
+    "car_recommendation": "Sell Car Recommended (No Parking Listed)",
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18542428&search_id=1549965202&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965202%26mode%3Dlist%26&"
   },
   {
     "overall_score": 72,
@@ -9017,7 +9083,7 @@
     "safety_score": 61,
     "tiffin_score": 85,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18366659&search_id=1549625956&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625956%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18366659&search_id=1549965373&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965373%26mode%3Dlist%26&"
   },
   {
     "overall_score": 72,
@@ -9127,7 +9193,7 @@
     "safety_score": 74,
     "tiffin_score": 76,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18094826&search_id=1549625938&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625938%26mode%3Dlist%26&featured=1&?listing_click=1"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18094826&search_id=1549965314&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965314%26mode%3Dlist%26&featured=1&?listing_click=1"
   },
   {
     "overall_score": 72,
@@ -9831,7 +9897,7 @@
     "safety_score": 62,
     "tiffin_score": 82,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18439522&search_id=1549625766&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625766%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18439522&search_id=1549964970&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549964970%26mode%3Dlist%26&"
   },
   {
     "overall_score": 71,
@@ -11019,7 +11085,7 @@
     "safety_score": 72,
     "tiffin_score": 92,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=658147&search_id=1549627286&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549627286%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=658147&search_id=1549966471&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966471%26mode%3Dlist%26&"
   },
   {
     "overall_score": 71,
@@ -11041,7 +11107,7 @@
     "safety_score": 61,
     "tiffin_score": 85,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18542076&search_id=1549625956&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625956%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18542076&search_id=1549965373&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965373%26mode%3Dlist%26&"
   },
   {
     "overall_score": 71,
@@ -11745,7 +11811,7 @@
     "safety_score": 61,
     "tiffin_score": 85,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18512162&search_id=1549625956&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625956%26mode%3Dlist%26&featured=1&?listing_click=1"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18512162&search_id=1549965373&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965373%26mode%3Dlist%26&featured=1&?listing_click=1"
   },
   {
     "overall_score": 71,
@@ -11811,7 +11877,7 @@
     "safety_score": 80,
     "tiffin_score": 70,
     "car_recommendation": "Keep Car Viable (Parking Mentioned)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18214308&search_id=1549626076&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626076%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18214308&search_id=1549965548&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965548%26mode%3Dlist%26&"
   },
   {
     "overall_score": 71,
@@ -11833,7 +11899,7 @@
     "safety_score": 68,
     "tiffin_score": 78,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18542229&search_id=1549626124&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626124%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18542229&search_id=1549965595&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965595%26mode%3Dlist%26&"
   },
   {
     "overall_score": 71,
@@ -11965,7 +12031,7 @@
     "safety_score": 61,
     "tiffin_score": 98,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18495183&search_id=1549626236&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626236%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18495183&search_id=1549965705&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965705%26mode%3Dlist%26&"
   },
   {
     "overall_score": 71,
@@ -12119,7 +12185,7 @@
     "safety_score": 68,
     "tiffin_score": 91,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18538904&search_id=1549625734&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625734%26mode%3Dlist%26&featured=1&?listing_click=1"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18538904&search_id=1549964918&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549964918%26mode%3Dlist%26&"
   },
   {
     "overall_score": 70,
@@ -12229,7 +12295,7 @@
     "safety_score": 68,
     "tiffin_score": 94,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18542085&search_id=1549626484&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626484%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18542085&search_id=1549965937&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965937%26mode%3Dlist%26&"
   },
   {
     "overall_score": 70,
@@ -12361,7 +12427,7 @@
     "safety_score": 68,
     "tiffin_score": 91,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18486185&search_id=1549625734&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625734%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18486185&search_id=1549964918&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549964918%26mode%3Dlist%26&"
   },
   {
     "overall_score": 70,
@@ -12563,6 +12629,28 @@
   },
   {
     "overall_score": 70,
+    "source": "spareroom",
+    "title": "Furnished Double Room | All Bills Included",
+    "area": "Goodmayes",
+    "postcode": "IG3",
+    "monthly_rent": 749,
+    "bills_included": true,
+    "effective_monthly_cost": 749,
+    "commute_minutes": 27,
+    "commute_summary": "Elizabeth Line to Farringdon (~27m)",
+    "flatmates_count": null,
+    "bathrooms_count": null,
+    "ensuite": false,
+    "min_term_months": null,
+    "space_score": 40,
+    "matched_space_keywords": "",
+    "safety_score": 68,
+    "tiffin_score": 91,
+    "car_recommendation": "Sell Car Recommended (No Parking Listed)",
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18542378&search_id=1549964918&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549964918%26mode%3Dlist%26&"
+  },
+  {
+    "overall_score": 70,
     "source": "openrent",
     "title": "\u00a3750 per month \u00a3173 per week 0.31 km Last updated around 1 week ago Room in a Sh",
     "area": "Tooting",
@@ -12735,7 +12823,7 @@
     "safety_score": 68,
     "tiffin_score": 94,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18542287&search_id=1549626484&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626484%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18542287&search_id=1549965937&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965937%26mode%3Dlist%26&"
   },
   {
     "overall_score": 70,
@@ -12757,7 +12845,7 @@
     "safety_score": 60,
     "tiffin_score": 95,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18160545&search_id=1549625652&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625652%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18160545&search_id=1549964796&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549964796%26mode%3Dlist%26&"
   },
   {
     "overall_score": 70,
@@ -13175,7 +13263,7 @@
     "safety_score": 63,
     "tiffin_score": 92,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18520168&search_id=1549625885&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625885%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18520168&search_id=1549965151&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965151%26mode%3Dlist%26&"
   },
   {
     "overall_score": 70,
@@ -13395,7 +13483,7 @@
     "safety_score": 64,
     "tiffin_score": 85,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=15097250&search_id=1549626551&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626551%26mode%3Dlist%26&featured=1&?listing_click=1"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=15097250&search_id=1549965991&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965991%26mode%3Dlist%26&featured=1&?listing_click=1"
   },
   {
     "overall_score": 70,
@@ -13681,7 +13769,7 @@
     "safety_score": 74,
     "tiffin_score": 76,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17755150&search_id=1549625938&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625938%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17755150&search_id=1549965314&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965314%26mode%3Dlist%26&"
   },
   {
     "overall_score": 70,
@@ -14011,7 +14099,7 @@
     "safety_score": 79,
     "tiffin_score": 76,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18541677&search_id=1549627154&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549627154%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18541677&search_id=1549966362&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966362%26mode%3Dlist%26&"
   },
   {
     "overall_score": 70,
@@ -14055,7 +14143,7 @@
     "safety_score": 61,
     "tiffin_score": 98,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18205070&search_id=1549626236&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626236%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18205070&search_id=1549965705&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965705%26mode%3Dlist%26&"
   },
   {
     "overall_score": 70,
@@ -14187,7 +14275,7 @@
     "safety_score": 78,
     "tiffin_score": 80,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18421981&search_id=1549626183&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626183%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18421981&search_id=1549965656&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965656%26mode%3Dlist%26&"
   },
   {
     "overall_score": 70,
@@ -14209,7 +14297,7 @@
     "safety_score": 74,
     "tiffin_score": 76,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=3765697&search_id=1549625938&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625938%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=3765697&search_id=1549965314&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965314%26mode%3Dlist%26&"
   },
   {
     "overall_score": 70,
@@ -14385,7 +14473,7 @@
     "safety_score": 60,
     "tiffin_score": 97,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=16271150&search_id=1549625811&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625811%26mode%3Dlist%26&featured=1&?listing_click=1"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=16271150&search_id=1549965023&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965023%26mode%3Dlist%26&featured=1&?listing_click=1"
   },
   {
     "overall_score": 69,
@@ -14781,7 +14869,7 @@
     "safety_score": 64,
     "tiffin_score": 85,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=2864863&search_id=1549626551&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626551%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=2864863&search_id=1549965991&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965991%26mode%3Dlist%26&"
   },
   {
     "overall_score": 69,
@@ -14979,7 +15067,7 @@
     "safety_score": 60,
     "tiffin_score": 97,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18338677&search_id=1549625811&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625811%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18338677&search_id=1549965023&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965023%26mode%3Dlist%26&"
   },
   {
     "overall_score": 69,
@@ -15001,7 +15089,7 @@
     "safety_score": 60,
     "tiffin_score": 97,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18495819&search_id=1549625811&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625811%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18495819&search_id=1549965023&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965023%26mode%3Dlist%26&"
   },
   {
     "overall_score": 69,
@@ -15199,7 +15287,7 @@
     "safety_score": 60,
     "tiffin_score": 97,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=16816463&search_id=1543828001&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1543828001%26mode%3Dlist%26&featured=1&?listing_click=1"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=16816463&search_id=1549965023&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965023%26mode%3Dlist%26&"
   },
   {
     "overall_score": 69,
@@ -15485,7 +15573,7 @@
     "safety_score": 56,
     "tiffin_score": 84,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18533910&search_id=1537047201&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1537047201%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18533910&search_id=1549966112&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966112%26mode%3Dlist%26&"
   },
   {
     "overall_score": 69,
@@ -15551,7 +15639,7 @@
     "safety_score": 60,
     "tiffin_score": 95,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=16955356&search_id=1549625652&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625652%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=16955356&search_id=1549964796&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549964796%26mode%3Dlist%26&"
   },
   {
     "overall_score": 69,
@@ -15705,7 +15793,7 @@
     "safety_score": 72,
     "tiffin_score": 92,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=9758683&search_id=1549627286&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549627286%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=9758683&search_id=1549966471&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966471%26mode%3Dlist%26&"
   },
   {
     "overall_score": 69,
@@ -15727,7 +15815,7 @@
     "safety_score": 61,
     "tiffin_score": 85,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=16856230&search_id=1549625956&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625956%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=16856230&search_id=1549965373&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965373%26mode%3Dlist%26&"
   },
   {
     "overall_score": 69,
@@ -16101,7 +16189,7 @@
     "safety_score": 74,
     "tiffin_score": 76,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=3946730&search_id=1549625938&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625938%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=3946730&search_id=1549965314&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965314%26mode%3Dlist%26&"
   },
   {
     "overall_score": 69,
@@ -16145,7 +16233,7 @@
     "safety_score": 64,
     "tiffin_score": 88,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18391695&search_id=1549625864&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625864%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18391695&search_id=1549965081&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965081%26mode%3Dlist%26&"
   },
   {
     "overall_score": 69,
@@ -16365,7 +16453,7 @@
     "safety_score": 68,
     "tiffin_score": 94,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18534408&search_id=1549626484&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626484%26mode%3Dlist%26&featured=1&?listing_click=1"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18534408&search_id=1549965937&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965937%26mode%3Dlist%26&featured=1&?listing_click=1"
   },
   {
     "overall_score": 69,
@@ -16585,7 +16673,7 @@
     "safety_score": 74,
     "tiffin_score": 76,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=4711525&search_id=1549625938&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625938%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=4711525&search_id=1549965314&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965314%26mode%3Dlist%26&"
   },
   {
     "overall_score": 69,
@@ -16607,7 +16695,7 @@
     "safety_score": 61,
     "tiffin_score": 98,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18447798&search_id=1549626236&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626236%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18447798&search_id=1549965705&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965705%26mode%3Dlist%26&"
   },
   {
     "overall_score": 69,
@@ -16651,7 +16739,7 @@
     "safety_score": 61,
     "tiffin_score": 85,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18328672&search_id=1549625956&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625956%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18328672&search_id=1549965373&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965373%26mode%3Dlist%26&"
   },
   {
     "overall_score": 69,
@@ -16783,7 +16871,7 @@
     "safety_score": 76,
     "tiffin_score": 93,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18201179&search_id=1549626367&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626367%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18201179&search_id=1549965822&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965822%26mode%3Dlist%26&"
   },
   {
     "overall_score": 68,
@@ -16849,7 +16937,7 @@
     "safety_score": 62,
     "tiffin_score": 95,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18350522&search_id=1549626297&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626297%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18350522&search_id=1549965760&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965760%26mode%3Dlist%26&"
   },
   {
     "overall_score": 68,
@@ -17113,7 +17201,7 @@
     "safety_score": 64,
     "tiffin_score": 88,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18498518&search_id=1549625864&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625864%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18498518&search_id=1549965081&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965081%26mode%3Dlist%26&"
   },
   {
     "overall_score": 68,
@@ -17135,7 +17223,7 @@
     "safety_score": 65,
     "tiffin_score": 78,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18520330&search_id=1549625997&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625997%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18520330&search_id=1549965419&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965419%26mode%3Dlist%26&"
   },
   {
     "overall_score": 68,
@@ -17443,7 +17531,7 @@
     "safety_score": 67,
     "tiffin_score": 82,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=16182196&search_id=1549626702&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626702%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=16182196&search_id=1549966041&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966041%26mode%3Dlist%26&"
   },
   {
     "overall_score": 68,
@@ -17487,7 +17575,7 @@
     "safety_score": 65,
     "tiffin_score": 78,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=2905035&search_id=1549625997&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625997%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=2905035&search_id=1549965419&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965419%26mode%3Dlist%26&"
   },
   {
     "overall_score": 68,
@@ -17531,7 +17619,7 @@
     "safety_score": 78,
     "tiffin_score": 80,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18510781&search_id=1549626183&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626183%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18510781&search_id=1549965656&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965656%26mode%3Dlist%26&"
   },
   {
     "overall_score": 68,
@@ -17773,7 +17861,7 @@
     "safety_score": 68,
     "tiffin_score": 94,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18533194&search_id=1549626484&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626484%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18533194&search_id=1549965937&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965937%26mode%3Dlist%26&"
   },
   {
     "overall_score": 68,
@@ -17949,7 +18037,7 @@
     "safety_score": 60,
     "tiffin_score": 97,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=16970135&search_id=1549625811&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625811%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=16970135&search_id=1549965023&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965023%26mode%3Dlist%26&"
   },
   {
     "overall_score": 68,
@@ -17971,7 +18059,7 @@
     "safety_score": 60,
     "tiffin_score": 97,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18541499&search_id=1549625811&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625811%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18541499&search_id=1549965023&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965023%26mode%3Dlist%26&"
   },
   {
     "overall_score": 68,
@@ -17993,7 +18081,7 @@
     "safety_score": 60,
     "tiffin_score": 97,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18542042&search_id=1549625811&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625811%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18542042&search_id=1549965023&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965023%26mode%3Dlist%26&"
   },
   {
     "overall_score": 68,
@@ -18081,7 +18169,7 @@
     "safety_score": 72,
     "tiffin_score": 92,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18521578&search_id=1549627286&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549627286%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18521578&search_id=1549966471&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966471%26mode%3Dlist%26&"
   },
   {
     "overall_score": 68,
@@ -18103,7 +18191,7 @@
     "safety_score": 59,
     "tiffin_score": 70,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=4729664&search_id=1549626925&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626925%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=4729664&search_id=1549966177&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966177%26mode%3Dlist%26&"
   },
   {
     "overall_score": 68,
@@ -18367,7 +18455,7 @@
     "safety_score": 61,
     "tiffin_score": 85,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18331065&search_id=1549625956&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625956%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18331065&search_id=1549965373&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965373%26mode%3Dlist%26&"
   },
   {
     "overall_score": 68,
@@ -18455,7 +18543,7 @@
     "safety_score": 76,
     "tiffin_score": 93,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18193322&search_id=1549626367&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626367%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18193322&search_id=1549965822&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965822%26mode%3Dlist%26&"
   },
   {
     "overall_score": 68,
@@ -18785,7 +18873,7 @@
     "safety_score": 58,
     "tiffin_score": 82,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=1172055&search_id=1549625904&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625904%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=1172055&search_id=1549965202&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965202%26mode%3Dlist%26&"
   },
   {
     "overall_score": 68,
@@ -18807,7 +18895,7 @@
     "safety_score": 74,
     "tiffin_score": 76,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17078815&search_id=1549066939&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549066939%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17078815&search_id=1549965314&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965314%26mode%3Dlist%26&"
   },
   {
     "overall_score": 68,
@@ -19049,7 +19137,7 @@
     "safety_score": 59,
     "tiffin_score": 70,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18541313&search_id=1549626925&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626925%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18541313&search_id=1549966177&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966177%26mode%3Dlist%26&"
   },
   {
     "overall_score": 68,
@@ -19511,7 +19599,7 @@
     "safety_score": 59,
     "tiffin_score": 70,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18134710&search_id=1533338280&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1533338280%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18134710&search_id=1549966177&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966177%26mode%3Dlist%26&"
   },
   {
     "overall_score": 67,
@@ -19577,7 +19665,7 @@
     "safety_score": 57,
     "tiffin_score": 68,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=4499343&search_id=1549626992&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626992%26mode%3Dlist%26&featured=1&?listing_click=1"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=4499343&search_id=1549966238&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966238%26mode%3Dlist%26&featured=1&?listing_click=1"
   },
   {
     "overall_score": 67,
@@ -19599,7 +19687,7 @@
     "safety_score": 61,
     "tiffin_score": 98,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18414760&search_id=1549626236&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626236%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18414760&search_id=1549965705&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965705%26mode%3Dlist%26&"
   },
   {
     "overall_score": 67,
@@ -19665,7 +19753,7 @@
     "safety_score": 59,
     "tiffin_score": 70,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17774525&search_id=1549626925&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626925%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17774525&search_id=1549966177&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966177%26mode%3Dlist%26&"
   },
   {
     "overall_score": 67,
@@ -19687,7 +19775,7 @@
     "safety_score": 61,
     "tiffin_score": 98,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=15688743&search_id=1549626236&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626236%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=15688743&search_id=1549965705&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965705%26mode%3Dlist%26&"
   },
   {
     "overall_score": 67,
@@ -19797,7 +19885,7 @@
     "safety_score": 80,
     "tiffin_score": 70,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17527529&search_id=1549626076&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626076%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17527529&search_id=1549965548&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965548%26mode%3Dlist%26&"
   },
   {
     "overall_score": 67,
@@ -20127,7 +20215,7 @@
     "safety_score": 62,
     "tiffin_score": 95,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=16797124&search_id=1549626297&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626297%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=16797124&search_id=1549965760&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965760%26mode%3Dlist%26&"
   },
   {
     "overall_score": 67,
@@ -20347,7 +20435,7 @@
     "safety_score": 62,
     "tiffin_score": 95,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=15914758&search_id=1549324645&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549324645%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=15914758&search_id=1549965760&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965760%26mode%3Dlist%26&"
   },
   {
     "overall_score": 67,
@@ -20611,7 +20699,7 @@
     "safety_score": 68,
     "tiffin_score": 91,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18517812&search_id=1549625734&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625734%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18517812&search_id=1549964918&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549964918%26mode%3Dlist%26&"
   },
   {
     "overall_score": 67,
@@ -20677,7 +20765,7 @@
     "safety_score": 74,
     "tiffin_score": 78,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18525038&search_id=1549627063&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549627063%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18525038&search_id=1549966304&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966304%26mode%3Dlist%26&"
   },
   {
     "overall_score": 67,
@@ -20765,7 +20853,7 @@
     "safety_score": 74,
     "tiffin_score": 78,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18451075&search_id=1549324769&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549324769%26mode%3Dlist%26&featured=1&?listing_click=1"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18451075&search_id=1549966304&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966304%26mode%3Dlist%26&featured=1&?listing_click=1"
   },
   {
     "overall_score": 67,
@@ -20963,7 +21051,7 @@
     "safety_score": 68,
     "tiffin_score": 91,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18534476&search_id=1549625734&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625734%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18534476&search_id=1549964918&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549964918%26mode%3Dlist%26&"
   },
   {
     "overall_score": 67,
@@ -21029,7 +21117,7 @@
     "safety_score": 60,
     "tiffin_score": 95,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18478045&search_id=1549625652&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625652%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18478045&search_id=1549964796&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549964796%26mode%3Dlist%26&"
   },
   {
     "overall_score": 67,
@@ -21073,7 +21161,7 @@
     "safety_score": 61,
     "tiffin_score": 85,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17891487&search_id=1549324584&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549324584%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17891487&search_id=1549965373&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965373%26mode%3Dlist%26&"
   },
   {
     "overall_score": 67,
@@ -21183,7 +21271,7 @@
     "safety_score": 63,
     "tiffin_score": 92,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17939795&search_id=1548612025&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1548612025%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17939795&search_id=1549965151&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965151%26mode%3Dlist%26&"
   },
   {
     "overall_score": 67,
@@ -21755,7 +21843,7 @@
     "safety_score": 68,
     "tiffin_score": 94,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18164653&search_id=1549626484&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626484%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18164653&search_id=1549965937&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965937%26mode%3Dlist%26&"
   },
   {
     "overall_score": 67,
@@ -21821,7 +21909,7 @@
     "safety_score": 58,
     "tiffin_score": 82,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=4564943&search_id=1549625904&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625904%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=4564943&search_id=1549965202&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965202%26mode%3Dlist%26&"
   },
   {
     "overall_score": 67,
@@ -21975,7 +22063,7 @@
     "safety_score": 80,
     "tiffin_score": 70,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18516124&search_id=1549626076&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626076%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18516124&search_id=1549965548&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965548%26mode%3Dlist%26&"
   },
   {
     "overall_score": 67,
@@ -22613,7 +22701,7 @@
     "safety_score": 60,
     "tiffin_score": 72,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18442834&search_id=1549626027&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626027%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18442834&search_id=1549965490&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965490%26mode%3Dlist%26&"
   },
   {
     "overall_score": 66,
@@ -22899,7 +22987,7 @@
     "safety_score": 56,
     "tiffin_score": 84,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17722435&search_id=1549626767&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626767%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17722435&search_id=1549966112&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966112%26mode%3Dlist%26&"
   },
   {
     "overall_score": 66,
@@ -22943,7 +23031,7 @@
     "safety_score": 80,
     "tiffin_score": 70,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18441172&search_id=1549626076&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626076%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18441172&search_id=1549965548&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965548%26mode%3Dlist%26&"
   },
   {
     "overall_score": 66,
@@ -23163,7 +23251,7 @@
     "safety_score": 59,
     "tiffin_score": 70,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18533834&search_id=1547672391&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1547672391%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18533834&search_id=1549966177&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966177%26mode%3Dlist%26&"
   },
   {
     "overall_score": 66,
@@ -23339,7 +23427,7 @@
     "safety_score": 76,
     "tiffin_score": 93,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17910214&search_id=1549626367&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626367%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17910214&search_id=1549965822&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965822%26mode%3Dlist%26&"
   },
   {
     "overall_score": 66,
@@ -23515,7 +23603,7 @@
     "safety_score": 78,
     "tiffin_score": 80,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=8501728&search_id=1547566746&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1547566746%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=8501728&search_id=1549965656&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965656%26mode%3Dlist%26&"
   },
   {
     "overall_score": 66,
@@ -23669,7 +23757,7 @@
     "safety_score": 67,
     "tiffin_score": 82,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=7757524&search_id=1549626702&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626702%26mode%3Dlist%26&featured=1&?listing_click=1"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=7757524&search_id=1549966041&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966041%26mode%3Dlist%26&featured=1&?listing_click=1"
   },
   {
     "overall_score": 66,
@@ -23713,7 +23801,7 @@
     "safety_score": 60,
     "tiffin_score": 97,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18541802&search_id=1549625811&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625811%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18541802&search_id=1549965023&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965023%26mode%3Dlist%26&"
   },
   {
     "overall_score": 66,
@@ -23757,7 +23845,7 @@
     "safety_score": 68,
     "tiffin_score": 94,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18323339&search_id=1549626484&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626484%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18323339&search_id=1549965937&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965937%26mode%3Dlist%26&"
   },
   {
     "overall_score": 66,
@@ -23889,7 +23977,7 @@
     "safety_score": 80,
     "tiffin_score": 70,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18443122&search_id=1549626076&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626076%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18443122&search_id=1549965548&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965548%26mode%3Dlist%26&"
   },
   {
     "overall_score": 66,
@@ -24109,7 +24197,7 @@
     "safety_score": 76,
     "tiffin_score": 93,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=16960323&search_id=1549626367&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626367%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=16960323&search_id=1549965822&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965822%26mode%3Dlist%26&"
   },
   {
     "overall_score": 66,
@@ -24153,7 +24241,7 @@
     "safety_score": 68,
     "tiffin_score": 78,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=1918822&search_id=1549626124&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626124%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=1918822&search_id=1549965595&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965595%26mode%3Dlist%26&"
   },
   {
     "overall_score": 66,
@@ -24263,7 +24351,7 @@
     "safety_score": 74,
     "tiffin_score": 76,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17667522&search_id=1549625938&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625938%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17667522&search_id=1549965314&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965314%26mode%3Dlist%26&"
   },
   {
     "overall_score": 66,
@@ -24351,7 +24439,7 @@
     "safety_score": 78,
     "tiffin_score": 80,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18529013&search_id=1549626183&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626183%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18529013&search_id=1549965656&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965656%26mode%3Dlist%26&"
   },
   {
     "overall_score": 66,
@@ -24615,7 +24703,7 @@
     "safety_score": 79,
     "tiffin_score": 76,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18541099&search_id=1549627154&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549627154%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18541099&search_id=1549966362&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966362%26mode%3Dlist%26&"
   },
   {
     "overall_score": 66,
@@ -24813,7 +24901,7 @@
     "safety_score": 58,
     "tiffin_score": 82,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18200296&search_id=1549625904&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625904%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18200296&search_id=1549965202&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965202%26mode%3Dlist%26&"
   },
   {
     "overall_score": 66,
@@ -24989,7 +25077,7 @@
     "safety_score": 62,
     "tiffin_score": 95,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18448932&search_id=1549626297&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626297%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18448932&search_id=1549965760&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965760%26mode%3Dlist%26&"
   },
   {
     "overall_score": 65,
@@ -25144,6 +25232,28 @@
     "tiffin_score": 95,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
     "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18538284&search_id=1546126307&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1546126307%26mode%3Dlist%26&"
+  },
+  {
+    "overall_score": 65,
+    "source": "spareroom",
+    "title": "Double Room",
+    "area": "Harrow",
+    "postcode": "HA1",
+    "monthly_rent": 600,
+    "bills_included": true,
+    "effective_monthly_cost": 600,
+    "commute_minutes": 38,
+    "commute_summary": "Metropolitan Line to Farringdon (~38m)",
+    "flatmates_count": null,
+    "bathrooms_count": null,
+    "ensuite": false,
+    "min_term_months": null,
+    "space_score": 40,
+    "matched_space_keywords": "",
+    "safety_score": 76,
+    "tiffin_score": 93,
+    "car_recommendation": "Sell Car Recommended (No Parking Listed)",
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=15107773&search_id=1549965822&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965822%26mode%3Dlist%26&"
   },
   {
     "overall_score": 65,
@@ -25341,7 +25451,7 @@
     "safety_score": 67,
     "tiffin_score": 82,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18523608&search_id=1547169900&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1547169900%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18523608&search_id=1549966041&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966041%26mode%3Dlist%26&"
   },
   {
     "overall_score": 65,
@@ -25495,7 +25605,7 @@
     "safety_score": 76,
     "tiffin_score": 93,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18510552&search_id=1549626367&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626367%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18510552&search_id=1549965822&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965822%26mode%3Dlist%26&"
   },
   {
     "overall_score": 65,
@@ -25649,7 +25759,7 @@
     "safety_score": 67,
     "tiffin_score": 82,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18535083&search_id=1545411248&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1545411248%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18535083&search_id=1549966041&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966041%26mode%3Dlist%26&"
   },
   {
     "overall_score": 65,
@@ -25935,7 +26045,7 @@
     "safety_score": 57,
     "tiffin_score": 68,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=4563424&search_id=1549626992&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626992%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=4563424&search_id=1549966238&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966238%26mode%3Dlist%26&"
   },
   {
     "overall_score": 65,
@@ -25957,7 +26067,7 @@
     "safety_score": 61,
     "tiffin_score": 98,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18515356&search_id=1549626236&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626236%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18515356&search_id=1549965705&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965705%26mode%3Dlist%26&"
   },
   {
     "overall_score": 65,
@@ -26001,7 +26111,7 @@
     "safety_score": 65,
     "tiffin_score": 78,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17201776&search_id=1549625997&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625997%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17201776&search_id=1549965419&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965419%26mode%3Dlist%26&"
   },
   {
     "overall_score": 65,
@@ -26133,7 +26243,7 @@
     "safety_score": 76,
     "tiffin_score": 93,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18310557&search_id=1547169755&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1547169755%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18310557&search_id=1549965822&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965822%26mode%3Dlist%26&"
   },
   {
     "overall_score": 65,
@@ -26177,7 +26287,7 @@
     "safety_score": 62,
     "tiffin_score": 95,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18527900&search_id=1549626297&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626297%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18527900&search_id=1549965760&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965760%26mode%3Dlist%26&"
   },
   {
     "overall_score": 65,
@@ -26441,7 +26551,7 @@
     "safety_score": 76,
     "tiffin_score": 93,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=4507508&search_id=1549626367&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626367%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=4507508&search_id=1549965822&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965822%26mode%3Dlist%26&"
   },
   {
     "overall_score": 65,
@@ -26463,7 +26573,29 @@
     "safety_score": 65,
     "tiffin_score": 78,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18541825&search_id=1549625997&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625997%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18541825&search_id=1549965419&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965419%26mode%3Dlist%26&"
+  },
+  {
+    "overall_score": 65,
+    "source": "spareroom",
+    "title": "Large Room near Acton Town station",
+    "area": "Acton",
+    "postcode": "W3",
+    "monthly_rent": 850,
+    "bills_included": null,
+    "effective_monthly_cost": 850,
+    "commute_minutes": 26,
+    "commute_summary": "Elizabeth Line to Farringdon (~26m)",
+    "flatmates_count": null,
+    "bathrooms_count": null,
+    "ensuite": false,
+    "min_term_months": null,
+    "space_score": 40,
+    "matched_space_keywords": "",
+    "safety_score": 68,
+    "tiffin_score": 78,
+    "car_recommendation": "Sell Car Recommended (No Parking Listed)",
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18514355&search_id=1549965595&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965595%26mode%3Dlist%26&"
   },
   {
     "overall_score": 65,
@@ -27233,7 +27365,7 @@
     "safety_score": 62,
     "tiffin_score": 82,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18499637&search_id=1549625766&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625766%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18499637&search_id=1549964970&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549964970%26mode%3Dlist%26&"
   },
   {
     "overall_score": 65,
@@ -27343,7 +27475,7 @@
     "safety_score": 72,
     "tiffin_score": 92,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=15202966&search_id=1549324816&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549324816%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=15202966&search_id=1549966471&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966471%26mode%3Dlist%26&"
   },
   {
     "overall_score": 65,
@@ -27475,7 +27607,29 @@
     "safety_score": 72,
     "tiffin_score": 92,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=15772307&search_id=1549627286&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549627286%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=15772307&search_id=1549966471&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966471%26mode%3Dlist%26&"
+  },
+  {
+    "overall_score": 65,
+    "source": "spareroom",
+    "title": "\u2b55 No Deposit \u00b7 5 Min to Ilford Station \ud83d\ude86",
+    "area": "Ilford",
+    "postcode": "IG1",
+    "monthly_rent": 950,
+    "bills_included": true,
+    "effective_monthly_cost": 950,
+    "commute_minutes": 24,
+    "commute_summary": "Elizabeth Line to Farringdon (~24m)",
+    "flatmates_count": null,
+    "bathrooms_count": null,
+    "ensuite": false,
+    "min_term_months": null,
+    "space_score": 40,
+    "matched_space_keywords": "",
+    "safety_score": 60,
+    "tiffin_score": 95,
+    "car_recommendation": "Sell Car Recommended (No Parking Listed)",
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17840679&search_id=1549964796&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549964796%26mode%3Dlist%26&"
   },
   {
     "overall_score": 65,
@@ -27497,7 +27651,7 @@
     "safety_score": 61,
     "tiffin_score": 85,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17342225&search_id=1549625956&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625956%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17342225&search_id=1549965373&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965373%26mode%3Dlist%26&"
   },
   {
     "overall_score": 65,
@@ -27629,7 +27783,7 @@
     "safety_score": 62,
     "tiffin_score": 95,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=10165822&search_id=1547169702&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1547169702%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=10165822&search_id=1549965760&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965760%26mode%3Dlist%26&"
   },
   {
     "overall_score": 65,
@@ -27695,7 +27849,7 @@
     "safety_score": 78,
     "tiffin_score": 80,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=16750487&search_id=1549626183&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626183%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=16750487&search_id=1549965656&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965656%26mode%3Dlist%26&"
   },
   {
     "overall_score": 65,
@@ -27739,7 +27893,7 @@
     "safety_score": 68,
     "tiffin_score": 78,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=11450710&search_id=1549626124&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626124%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=11450710&search_id=1549965595&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965595%26mode%3Dlist%26&"
   },
   {
     "overall_score": 65,
@@ -28228,6 +28382,28 @@
   {
     "overall_score": 64,
     "source": "spareroom",
+    "title": "1 bigger than double room &2nd bigger than box ro",
+    "area": "Wembley",
+    "postcode": "HA9",
+    "monthly_rent": 785,
+    "bills_included": true,
+    "effective_monthly_cost": 785,
+    "commute_minutes": 34,
+    "commute_summary": "Bakerloo/Met to Farringdon (~34m)",
+    "flatmates_count": null,
+    "bathrooms_count": null,
+    "ensuite": false,
+    "min_term_months": null,
+    "space_score": 40,
+    "matched_space_keywords": "",
+    "safety_score": 62,
+    "tiffin_score": 95,
+    "car_recommendation": "Sell Car Recommended (No Parking Listed)",
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18542337&search_id=1549965760&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965760%26mode%3Dlist%26&"
+  },
+  {
+    "overall_score": 64,
+    "source": "spareroom",
     "title": "Double Room available in Streatham Hill",
     "area": "Norbury",
     "postcode": "SW16",
@@ -28355,7 +28531,7 @@
     "safety_score": 67,
     "tiffin_score": 82,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17507458&search_id=1549324714&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549324714%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17507458&search_id=1549966041&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966041%26mode%3Dlist%26&"
   },
   {
     "overall_score": 64,
@@ -28443,7 +28619,7 @@
     "safety_score": 64,
     "tiffin_score": 85,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18488663&search_id=1549626551&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626551%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18488663&search_id=1549965991&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965991%26mode%3Dlist%26&"
   },
   {
     "overall_score": 64,
@@ -28575,7 +28751,7 @@
     "safety_score": 64,
     "tiffin_score": 85,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=16667862&search_id=1549626551&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626551%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=16667862&search_id=1549965991&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965991%26mode%3Dlist%26&"
   },
   {
     "overall_score": 64,
@@ -28685,7 +28861,7 @@
     "safety_score": 74,
     "tiffin_score": 78,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=11879491&search_id=1549627063&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549627063%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=11879491&search_id=1549966304&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966304%26mode%3Dlist%26&"
   },
   {
     "overall_score": 64,
@@ -28729,7 +28905,7 @@
     "safety_score": 74,
     "tiffin_score": 78,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=10982659&search_id=1549627063&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549627063%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=10982659&search_id=1549966304&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966304%26mode%3Dlist%26&"
   },
   {
     "overall_score": 64,
@@ -28773,7 +28949,7 @@
     "safety_score": 74,
     "tiffin_score": 78,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=15563537&search_id=1549627063&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549627063%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=15563537&search_id=1549966304&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966304%26mode%3Dlist%26&"
   },
   {
     "overall_score": 64,
@@ -28795,7 +28971,7 @@
     "safety_score": 74,
     "tiffin_score": 78,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=10569373&search_id=1549627063&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549627063%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=10569373&search_id=1549966304&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966304%26mode%3Dlist%26&"
   },
   {
     "overall_score": 64,
@@ -28817,7 +28993,7 @@
     "safety_score": 56,
     "tiffin_score": 84,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18516693&search_id=1549626767&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626767%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18516693&search_id=1549966112&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966112%26mode%3Dlist%26&"
   },
   {
     "overall_score": 64,
@@ -28905,7 +29081,7 @@
     "safety_score": 80,
     "tiffin_score": 70,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=9333997&search_id=1549626076&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626076%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=9333997&search_id=1549965548&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965548%26mode%3Dlist%26&"
   },
   {
     "overall_score": 64,
@@ -29411,7 +29587,7 @@
     "safety_score": 65,
     "tiffin_score": 78,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17606552&search_id=1549625997&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625997%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17606552&search_id=1549965419&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965419%26mode%3Dlist%26&"
   },
   {
     "overall_score": 64,
@@ -29587,7 +29763,7 @@
     "safety_score": 78,
     "tiffin_score": 80,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18530053&search_id=1549626183&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626183%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18530053&search_id=1549965656&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965656%26mode%3Dlist%26&"
   },
   {
     "overall_score": 64,
@@ -29829,7 +30005,7 @@
     "safety_score": 57,
     "tiffin_score": 68,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=10344550&search_id=1549626992&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626992%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=10344550&search_id=1549966238&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966238%26mode%3Dlist%26&"
   },
   {
     "overall_score": 64,
@@ -30577,7 +30753,7 @@
     "safety_score": 57,
     "tiffin_score": 68,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18534540&search_id=1549626992&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626992%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18534540&search_id=1549966238&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966238%26mode%3Dlist%26&"
   },
   {
     "overall_score": 63,
@@ -30599,7 +30775,7 @@
     "safety_score": 62,
     "tiffin_score": 82,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18157419&search_id=1549625766&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625766%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18157419&search_id=1549964970&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549964970%26mode%3Dlist%26&"
   },
   {
     "overall_score": 63,
@@ -30731,7 +30907,7 @@
     "safety_score": 62,
     "tiffin_score": 82,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18531781&search_id=1549625766&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625766%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18531781&search_id=1549964970&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549964970%26mode%3Dlist%26&"
   },
   {
     "overall_score": 63,
@@ -30863,7 +31039,7 @@
     "safety_score": 56,
     "tiffin_score": 84,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17786044&search_id=1549626767&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626767%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17786044&search_id=1549966112&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966112%26mode%3Dlist%26&"
   },
   {
     "overall_score": 63,
@@ -30885,7 +31061,7 @@
     "safety_score": 57,
     "tiffin_score": 68,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=13703011&search_id=1549626992&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626992%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=13703011&search_id=1549966238&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966238%26mode%3Dlist%26&"
   },
   {
     "overall_score": 63,
@@ -30907,7 +31083,7 @@
     "safety_score": 62,
     "tiffin_score": 82,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18435639&search_id=1549625766&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625766%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18435639&search_id=1549964970&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549964970%26mode%3Dlist%26&"
   },
   {
     "overall_score": 63,
@@ -31039,7 +31215,7 @@
     "safety_score": 62,
     "tiffin_score": 82,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18499645&search_id=1549625766&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625766%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18499645&search_id=1549964970&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549964970%26mode%3Dlist%26&"
   },
   {
     "overall_score": 63,
@@ -31303,7 +31479,7 @@
     "safety_score": 62,
     "tiffin_score": 82,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18279270&search_id=1549625766&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625766%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18279270&search_id=1549964970&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549964970%26mode%3Dlist%26&"
   },
   {
     "overall_score": 63,
@@ -31369,7 +31545,7 @@
     "safety_score": 57,
     "tiffin_score": 68,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17072335&search_id=1549626992&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626992%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17072335&search_id=1549966238&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966238%26mode%3Dlist%26&"
   },
   {
     "overall_score": 63,
@@ -31391,7 +31567,7 @@
     "safety_score": 62,
     "tiffin_score": 82,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18541869&search_id=1549625766&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625766%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18541869&search_id=1549964970&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549964970%26mode%3Dlist%26&"
   },
   {
     "overall_score": 63,
@@ -31809,7 +31985,7 @@
     "safety_score": 67,
     "tiffin_score": 82,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18460051&search_id=1549626702&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626702%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18460051&search_id=1549966041&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966041%26mode%3Dlist%26&"
   },
   {
     "overall_score": 63,
@@ -31919,7 +32095,7 @@
     "safety_score": 60,
     "tiffin_score": 72,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18410139&search_id=1549626027&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626027%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18410139&search_id=1549965490&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965490%26mode%3Dlist%26&"
   },
   {
     "overall_score": 63,
@@ -32073,7 +32249,7 @@
     "safety_score": 56,
     "tiffin_score": 84,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=4252477&search_id=1549626767&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626767%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=4252477&search_id=1549966112&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966112%26mode%3Dlist%26&"
   },
   {
     "overall_score": 63,
@@ -32227,7 +32403,7 @@
     "safety_score": 61,
     "tiffin_score": 98,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18533187&search_id=1549626236&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626236%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18533187&search_id=1549965705&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965705%26mode%3Dlist%26&"
   },
   {
     "overall_score": 63,
@@ -32249,7 +32425,7 @@
     "safety_score": 80,
     "tiffin_score": 70,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18153712&search_id=1549626076&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626076%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18153712&search_id=1549965548&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965548%26mode%3Dlist%26&"
   },
   {
     "overall_score": 63,
@@ -32403,7 +32579,7 @@
     "safety_score": 59,
     "tiffin_score": 70,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18541258&search_id=1549626925&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626925%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18541258&search_id=1549966177&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966177%26mode%3Dlist%26&"
   },
   {
     "overall_score": 63,
@@ -32447,7 +32623,7 @@
     "safety_score": 72,
     "tiffin_score": 92,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18498120&search_id=1549627286&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549627286%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18498120&search_id=1549966471&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966471%26mode%3Dlist%26&"
   },
   {
     "overall_score": 63,
@@ -32513,7 +32689,7 @@
     "safety_score": 72,
     "tiffin_score": 92,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=15237458&search_id=1549627286&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549627286%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=15237458&search_id=1549966471&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966471%26mode%3Dlist%26&"
   },
   {
     "overall_score": 63,
@@ -32733,7 +32909,7 @@
     "safety_score": 59,
     "tiffin_score": 70,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17806324&search_id=1549626925&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626925%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17806324&search_id=1549966177&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966177%26mode%3Dlist%26&"
   },
   {
     "overall_score": 63,
@@ -32865,7 +33041,7 @@
     "safety_score": 65,
     "tiffin_score": 78,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=10063513&search_id=1549625997&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625997%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=10063513&search_id=1549965419&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965419%26mode%3Dlist%26&"
   },
   {
     "overall_score": 63,
@@ -32887,7 +33063,7 @@
     "safety_score": 68,
     "tiffin_score": 78,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=16224580&search_id=1549626124&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626124%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=16224580&search_id=1549965595&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965595%26mode%3Dlist%26&"
   },
   {
     "overall_score": 63,
@@ -33041,7 +33217,7 @@
     "safety_score": 78,
     "tiffin_score": 80,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=3405453&search_id=1549626183&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626183%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=3405453&search_id=1549965656&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965656%26mode%3Dlist%26&"
   },
   {
     "overall_score": 63,
@@ -33217,7 +33393,7 @@
     "safety_score": 78,
     "tiffin_score": 80,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18378191&search_id=1549626183&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626183%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18378191&search_id=1549965656&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965656%26mode%3Dlist%26&"
   },
   {
     "overall_score": 63,
@@ -33393,7 +33569,7 @@
     "safety_score": 56,
     "tiffin_score": 84,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18486518&search_id=1549626767&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626767%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18486518&search_id=1549966112&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966112%26mode%3Dlist%26&"
   },
   {
     "overall_score": 63,
@@ -33569,7 +33745,7 @@
     "safety_score": 57,
     "tiffin_score": 68,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17581390&search_id=1549626992&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626992%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17581390&search_id=1549966238&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966238%26mode%3Dlist%26&"
   },
   {
     "overall_score": 62,
@@ -33745,7 +33921,7 @@
     "safety_score": 62,
     "tiffin_score": 95,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18457732&search_id=1549626297&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626297%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18457732&search_id=1549965760&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965760%26mode%3Dlist%26&"
   },
   {
     "overall_score": 62,
@@ -34163,7 +34339,7 @@
     "safety_score": 60,
     "tiffin_score": 72,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=16647692&search_id=1549626027&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626027%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=16647692&search_id=1549965490&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965490%26mode%3Dlist%26&"
   },
   {
     "overall_score": 62,
@@ -34185,7 +34361,7 @@
     "safety_score": 74,
     "tiffin_score": 78,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18487752&search_id=1549627063&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549627063%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18487752&search_id=1549966304&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966304%26mode%3Dlist%26&"
   },
   {
     "overall_score": 62,
@@ -34383,7 +34559,7 @@
     "safety_score": 59,
     "tiffin_score": 70,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17990235&search_id=1549626925&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626925%26mode%3Dlist%26&featured=1&?listing_click=1"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17990235&search_id=1549966177&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966177%26mode%3Dlist%26&featured=1&?listing_click=1"
   },
   {
     "overall_score": 62,
@@ -34537,7 +34713,7 @@
     "safety_score": 72,
     "tiffin_score": 92,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=10073002&search_id=1549627286&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549627286%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=10073002&search_id=1549966471&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966471%26mode%3Dlist%26&"
   },
   {
     "overall_score": 62,
@@ -34647,7 +34823,7 @@
     "safety_score": 68,
     "tiffin_score": 78,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18540101&search_id=1549626124&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626124%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18540101&search_id=1549965595&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965595%26mode%3Dlist%26&"
   },
   {
     "overall_score": 62,
@@ -34867,7 +35043,29 @@
     "safety_score": 78,
     "tiffin_score": 80,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17966974&search_id=1549626183&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626183%26mode%3Dlist%26&featured=1&?listing_click=1"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17966974&search_id=1549965656&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965656%26mode%3Dlist%26&featured=1&?listing_click=1"
+  },
+  {
+    "overall_score": 62,
+    "source": "spareroom",
+    "title": "Huge double 10 mins to Lewisham Centre",
+    "area": "Lewisham",
+    "postcode": "SE13",
+    "monthly_rent": 995,
+    "bills_included": true,
+    "effective_monthly_cost": 995,
+    "commute_minutes": 26,
+    "commute_summary": "Southeastern/DLR to Blackfriars (~26m)",
+    "flatmates_count": null,
+    "bathrooms_count": null,
+    "ensuite": false,
+    "min_term_months": null,
+    "space_score": 55,
+    "matched_space_keywords": "huge double",
+    "safety_score": 60,
+    "tiffin_score": 72,
+    "car_recommendation": "Sell Car Recommended (No Parking Listed)",
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=15757342&search_id=1549965490&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965490%26mode%3Dlist%26&"
   },
   {
     "overall_score": 62,
@@ -34955,7 +35153,7 @@
     "safety_score": 67,
     "tiffin_score": 82,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=12951151&search_id=1549209046&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549209046%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=12951151&search_id=1549966041&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966041%26mode%3Dlist%26&"
   },
   {
     "overall_score": 62,
@@ -35153,7 +35351,7 @@
     "safety_score": 60,
     "tiffin_score": 72,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18254821&search_id=1549626027&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626027%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18254821&search_id=1549965490&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965490%26mode%3Dlist%26&"
   },
   {
     "overall_score": 62,
@@ -35241,7 +35439,7 @@
     "safety_score": 60,
     "tiffin_score": 97,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18228464&search_id=1549625811&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625811%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18228464&search_id=1549965023&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965023%26mode%3Dlist%26&"
   },
   {
     "overall_score": 61,
@@ -35285,7 +35483,7 @@
     "safety_score": 57,
     "tiffin_score": 68,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=1158770&search_id=1549324754&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549324754%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=1158770&search_id=1549966238&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966238%26mode%3Dlist%26&"
   },
   {
     "overall_score": 61,
@@ -35307,7 +35505,7 @@
     "safety_score": 57,
     "tiffin_score": 68,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=16407142&search_id=1549626992&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626992%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=16407142&search_id=1549966238&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966238%26mode%3Dlist%26&"
   },
   {
     "overall_score": 61,
@@ -35505,7 +35703,7 @@
     "safety_score": 57,
     "tiffin_score": 68,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17867910&search_id=1549626992&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626992%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17867910&search_id=1549966238&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966238%26mode%3Dlist%26&"
   },
   {
     "overall_score": 61,
@@ -35571,7 +35769,7 @@
     "safety_score": 56,
     "tiffin_score": 84,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=15928311&search_id=1549324725&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549324725%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=15928311&search_id=1549966112&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966112%26mode%3Dlist%26&"
   },
   {
     "overall_score": 61,
@@ -35637,7 +35835,7 @@
     "safety_score": 62,
     "tiffin_score": 95,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17375695&search_id=1549626297&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626297%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17375695&search_id=1549965760&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965760%26mode%3Dlist%26&"
   },
   {
     "overall_score": 61,
@@ -35769,7 +35967,7 @@
     "safety_score": 64,
     "tiffin_score": 85,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18249598&search_id=1549626551&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626551%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18249598&search_id=1549965991&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965991%26mode%3Dlist%26&"
   },
   {
     "overall_score": 61,
@@ -35857,7 +36055,7 @@
     "safety_score": 64,
     "tiffin_score": 85,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18149073&search_id=1549626551&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626551%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18149073&search_id=1549965991&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965991%26mode%3Dlist%26&"
   },
   {
     "overall_score": 61,
@@ -36033,7 +36231,7 @@
     "safety_score": 60,
     "tiffin_score": 72,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17329768&search_id=1549626027&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626027%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17329768&search_id=1549965490&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965490%26mode%3Dlist%26&"
   },
   {
     "overall_score": 61,
@@ -36077,7 +36275,7 @@
     "safety_score": 67,
     "tiffin_score": 82,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17370690&search_id=1549626702&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626702%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17370690&search_id=1549966041&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966041%26mode%3Dlist%26&"
   },
   {
     "overall_score": 61,
@@ -36429,7 +36627,7 @@
     "safety_score": 59,
     "tiffin_score": 70,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18542008&search_id=1549626925&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626925%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18542008&search_id=1549966177&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966177%26mode%3Dlist%26&"
   },
   {
     "overall_score": 61,
@@ -36605,7 +36803,7 @@
     "safety_score": 65,
     "tiffin_score": 78,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18433627&search_id=1549625997&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625997%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18433627&search_id=1549965419&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965419%26mode%3Dlist%26&"
   },
   {
     "overall_score": 61,
@@ -36803,7 +37001,7 @@
     "safety_score": 65,
     "tiffin_score": 78,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18507975&search_id=1549625997&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625997%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18507975&search_id=1549965419&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965419%26mode%3Dlist%26&"
   },
   {
     "overall_score": 61,
@@ -37177,7 +37375,7 @@
     "safety_score": 56,
     "tiffin_score": 84,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18030300&search_id=1549626767&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626767%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18030300&search_id=1549966112&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966112%26mode%3Dlist%26&"
   },
   {
     "overall_score": 60,
@@ -37529,7 +37727,7 @@
     "safety_score": 60,
     "tiffin_score": 72,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17195435&search_id=1549626027&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626027%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17195435&search_id=1549965490&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965490%26mode%3Dlist%26&"
   },
   {
     "overall_score": 60,
@@ -37573,7 +37771,7 @@
     "safety_score": 80,
     "tiffin_score": 70,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18496073&search_id=1549626076&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626076%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18496073&search_id=1549965548&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965548%26mode%3Dlist%26&"
   },
   {
     "overall_score": 60,
@@ -37683,7 +37881,7 @@
     "safety_score": 72,
     "tiffin_score": 92,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18157240&search_id=1549627286&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549627286%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18157240&search_id=1549966471&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966471%26mode%3Dlist%26&"
   },
   {
     "overall_score": 60,
@@ -37859,7 +38057,7 @@
     "safety_score": 59,
     "tiffin_score": 70,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18536968&search_id=1549626925&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626925%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18536968&search_id=1549966177&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966177%26mode%3Dlist%26&"
   },
   {
     "overall_score": 60,
@@ -37881,7 +38079,7 @@
     "safety_score": 62,
     "tiffin_score": 82,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18541852&search_id=1549625766&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625766%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18541852&search_id=1549964970&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549964970%26mode%3Dlist%26&"
   },
   {
     "overall_score": 59,
@@ -37925,7 +38123,7 @@
     "safety_score": 57,
     "tiffin_score": 68,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18494166&search_id=1549626992&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626992%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18494166&search_id=1549966238&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966238%26mode%3Dlist%26&"
   },
   {
     "overall_score": 59,
@@ -38013,7 +38211,7 @@
     "safety_score": 62,
     "tiffin_score": 82,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18539906&search_id=1549625766&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549625766%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18539906&search_id=1549964970&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549964970%26mode%3Dlist%26&"
   },
   {
     "overall_score": 59,
@@ -38167,7 +38365,7 @@
     "safety_score": 67,
     "tiffin_score": 82,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18542143&search_id=1549626702&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626702%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18542143&search_id=1549966041&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966041%26mode%3Dlist%26&"
   },
   {
     "overall_score": 59,
@@ -38211,7 +38409,7 @@
     "safety_score": 74,
     "tiffin_score": 78,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18298170&search_id=1549627063&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549627063%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18298170&search_id=1549966304&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966304%26mode%3Dlist%26&"
   },
   {
     "overall_score": 59,
@@ -38233,7 +38431,7 @@
     "safety_score": 61,
     "tiffin_score": 98,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18400472&search_id=1549626236&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626236%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18400472&search_id=1549965705&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965705%26mode%3Dlist%26&"
   },
   {
     "overall_score": 59,
@@ -38585,7 +38783,7 @@
     "safety_score": 76,
     "tiffin_score": 93,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17855860&search_id=1549626367&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626367%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=17855860&search_id=1549965822&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965822%26mode%3Dlist%26&"
   },
   {
     "overall_score": 58,
@@ -38607,7 +38805,7 @@
     "safety_score": 64,
     "tiffin_score": 85,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=16749929&search_id=1549626551&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626551%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=16749929&search_id=1549965991&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965991%26mode%3Dlist%26&"
   },
   {
     "overall_score": 58,
@@ -38695,7 +38893,7 @@
     "safety_score": 67,
     "tiffin_score": 82,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18438958&search_id=1546126553&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1546126553%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18438958&search_id=1549966041&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966041%26mode%3Dlist%26&"
   },
   {
     "overall_score": 58,
@@ -39003,7 +39201,7 @@
     "safety_score": 56,
     "tiffin_score": 84,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18475048&search_id=1549626767&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626767%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18475048&search_id=1549966112&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549966112%26mode%3Dlist%26&"
   },
   {
     "overall_score": 57,
@@ -39069,7 +39267,7 @@
     "safety_score": 62,
     "tiffin_score": 95,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18515178&search_id=1549626297&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626297%26mode%3Dlist%26&featured=1&?listing_click=1"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=18515178&search_id=1549965760&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965760%26mode%3Dlist%26&featured=1&?listing_click=1"
   },
   {
     "overall_score": 57,
@@ -39091,7 +39289,7 @@
     "safety_score": 76,
     "tiffin_score": 93,
     "car_recommendation": "Sell Car Recommended (No Parking Listed)",
-    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=16792867&search_id=1549626367&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549626367%26mode%3Dlist%26&"
+    "url": "https://www.spareroom.co.uk/flatshare/flatshare_detail.pl?flatshare_id=16792867&search_id=1549965822&city_id=&flatshare_type=offered&search_results=%2Fflatshare%2F%3Fsearch_id%3D1549965822%26mode%3Dlist%26&"
   },
   {
     "overall_score": 57,
